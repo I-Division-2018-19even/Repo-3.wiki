@@ -14,7 +14,7 @@ As the arm moves away from it's off position it releases the micro-switch provid
 When the toggle gets switched “OFF” it actually reverses the motor’s direction. The arm reverses direction returning towards it's 'OFF' position. When the arm runs into the micro-switch it stops.
 
 ## Components:
-Battery Holder 2-AA Cells (Note: 3 AA's or even 4 AA's will work, faster, maybe too fast )
-DPDT Toggle Switch
-SPDT Micro-Switch (Just about any with 3 pins and a lever should work.)
-Gear Motor
+1. Battery Holder 2-AA Cells 
+2. DPDT Toggle Switch
+3. SPDT Micro-Switch (Just about any with 3 pins and a lever should work.)
+4. Gear Motor
