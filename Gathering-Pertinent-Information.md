@@ -1,5 +1,4 @@
-# NEED STATEMENT:
-# USELESS MACHINE:
+# NEED STATEMENT: USELESS MACHINE:
 A useless machine is a device which has a function but no direct purpose or devices which have no function or which malfunction are not considered to be "useless machines".
 
 # EXISTING MACHINES:
