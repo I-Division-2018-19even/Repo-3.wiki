@@ -1,4 +1,4 @@
-# NEED STATEMENT: USELESS MACHINE:
+![fig](https://hackster.imgix.net/uploads/attachments/298665/FBU6X85J20P6H96.LARGE.jpg?auto=compress%2Cformat&w=1280&h=960&fit=max)# NEED STATEMENT: USELESS MACHINE:
 A useless machine is a device which has a function but no direct purpose or devices which have no function or which malfunction are not considered to be "useless machines".
 
 # EXISTING MACHINES:
