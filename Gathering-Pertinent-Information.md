@@ -1,4 +1,4 @@
-![fig](https://hackster.imgix.net/uploads/attachments/298665/FBU6X85J20P6H96.LARGE.jpg?auto=compress%2Cformat&w=1280&h=960&fit=max)# NEED STATEMENT: USELESS MACHINE:
+# NEED STATEMENT: USELESS MACHINE:
 A useless machine is a device which has a function but no direct purpose or devices which have no function or which malfunction are not considered to be "useless machines".
 
 # EXISTING MACHINES:
@@ -18,3 +18,6 @@ When the toggle gets switched “OFF” it actually reverses the motor’s direc
 2. DPDT Toggle Switch
 3. SPDT Micro-Switch (Just about any with 3 pins and a lever should work.)
 4. Gear Motor
+
+
+![fig](https://hackster.imgix.net/uploads/attachments/298665/FBU6X85J20P6H96.LARGE.jpg?auto=compress%2Cformat&w=1280&h=960&fit=max)
