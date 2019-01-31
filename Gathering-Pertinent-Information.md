@@ -50,9 +50,17 @@ link2:
 
 ![fig 3](https://hackster.imgix.net/uploads/attachments/359671/1_SGUOMosGKH.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
 
-## Components
+## working:
 
-1.Arduino Nano (or any equally small Arduino type) 
-2.Sound Detector Module 
-3. 5 volt power supply (or 12 volt with Stepdown Module)
-4.Individually Addressable LED strips 60 leds per. meter 
+The strip responds in a few ways:
+
+Changes color/brightness/saturation based on volume of each octave.
+Repeats the same 11 LED pattern across the strip (but morphs the colors and flip-flops each set so it looks more continuous.
+As it gets louder, the pattern chases along the strip.
+At the loudest, it strobes white briefly.
+You need to test out the pink noise to get it tuned correctly. this changes from board to board.
+
+
+
+
+  
