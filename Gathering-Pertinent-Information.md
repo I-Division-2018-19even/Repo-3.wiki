@@ -19,6 +19,8 @@ When the toggle gets switched “OFF” it actually reverses the motor’s direc
 3. SPDT Micro-Switch (Just about any with 3 pins and a lever should work.)
 4. Gear Motor
 
+link:   [https://www.youtube.com/watch?v=jh86qheC2Es](https://www.youtube.com/watch?v=jh86qheC2Es)
+
 
 ![fig](https://hackster.imgix.net/uploads/attachments/298665/FBU6X85J20P6H96.LARGE.jpg?auto=compress%2Cformat&w=1280&h=960&fit=max)
 
