@@ -69,6 +69,10 @@ You need to test out the pink noise to get it tuned correctly. this changes from
 1. 5 volt power supply (or 12 volt with Stepdown Module)
 1. Individually Addressable LED strips 60 leds per. meter
 
+link 1:https://create.arduino.cc/projecthub
+
+
+### TYPE 4:Arduino Stringent, the $15 Wall Plotter
 
 
 
