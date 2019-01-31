@@ -21,3 +21,16 @@ When the toggle gets switched “OFF” it actually reverses the motor’s direc
 
 
 ![fig](https://hackster.imgix.net/uploads/attachments/298665/FBU6X85J20P6H96.LARGE.jpg?auto=compress%2Cformat&w=1280&h=960&fit=max)
+
+What this project requires:
+1. Parts and consumables
+2. One perf board (or strip board)
+3. Nine bicoloured LEDs, common cathode
+4. Nine identical resistors, in the 100-220 ohm range
+5. Six identical resistors, in the 10kohm - 500kohm range
+6. One single pole, double throw switch
+7. A bunch of header pins
+8. A bunch of electrical wire
+9. One small square sheet of transparent acrylic, ~ 1 mm thick, 8 cm on the side
+10. Clear sticky tape
+11. Heatshrinks (optional)
