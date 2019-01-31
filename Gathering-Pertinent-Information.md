@@ -46,3 +46,4 @@ The computer always plays first. This decision alone, makes the game much easier
 
 link1:[https://create.arduino.cc/projecthub/nickthegreek82/arduino-touch-tic-tac-toe-game-792816?ref=tag&ref_id=games&offset=10](https://create.arduino.cc/projecthub/nickthegreek82/arduino-touch-tic-tac-toe-game-792816?ref=tag&ref_id=games&offset=10)
 link2:
+### TYPE 3 : Arduino Based Dancing Light
