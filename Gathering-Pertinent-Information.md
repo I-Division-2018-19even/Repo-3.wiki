@@ -2,7 +2,7 @@
 A useless machine is a device which has a function but no direct purpose or devices which have no function or which malfunction are not considered to be "useless machines".
 
 # EXISTING MACHINES:
-### TYPE 1:
+### TYPE 1:The Ultimate machine
 
 ![fig 1.1-useless box](https://cdn.instructables.com/F33/UAO2/ILY0RL2P/F33UAO2ILY0RL2P.LARGE.jpg?auto=webp&width=432&crop=3:2)
 
@@ -23,7 +23,7 @@ link:   [https://www.youtube.com/watch?v=jh86qheC2Es](https://www.youtube.com/wa
 
          [https://www.instructables.com/id/The-Most-Useless-Machine/](https://www.instructables.com/id/The-Most-Useless-Machine/)
 
-### TYPE 2:
+### TYPE 2: Ardiuno Based Tic Tack Toe
 
 ![fig](https://hackster.imgix.net/uploads/attachments/298665/FBU6X85J20P6H96.LARGE.jpg?auto=compress%2Cformat&w=1280&h=960&fit=max)
 
@@ -39,3 +39,5 @@ What this project requires:
 9. One small square sheet of transparent acrylic, ~ 1 mm thick, 8 cm on the side
 10. Clear sticky tape
 11. Heatshrinks (optional)
+
+***
