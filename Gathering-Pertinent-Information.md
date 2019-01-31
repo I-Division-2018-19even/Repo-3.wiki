@@ -72,7 +72,7 @@ You need to test out the pink noise to get it tuned correctly. this changes from
 link 1:https://create.arduino.cc/projecthub
 
 
-### TYPE 4:Arduino Stringent, the $15 Wall Plotter
+### TYPE 4:Arduino tringent, the $15 Wall Plotter
 
 
 
