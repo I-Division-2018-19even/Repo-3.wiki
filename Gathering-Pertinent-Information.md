@@ -2,9 +2,9 @@
 A useless machine is a device which has a function but no direct purpose or devices which have no function or which malfunction are not considered to be "useless machines".
 
 # EXISTING MACHINES:
-TYPE 1:
+### TYPE 1:
 
-![](https://cdn.instructables.com/F33/UAO2/ILY0RL2P/F33UAO2ILY0RL2P.LARGE.jpg)
+![fig 1.1-useless box](https://cdn.instructables.com/F33/UAO2/ILY0RL2P/F33UAO2ILY0RL2P.LARGE.jpg?auto=webp&width=432&crop=3:2)
 
 ## Working:
 When idle, the circuitry is fully powered down. The toggle is “Reverse” direction, and the micro-switch is being held in the off position by the servo arm.
@@ -21,6 +21,9 @@ When the toggle gets switched “OFF” it actually reverses the motor’s direc
 
 link:   [https://www.youtube.com/watch?v=jh86qheC2Es](https://www.youtube.com/watch?v=jh86qheC2Es)
 
+         [https://www.instructables.com/id/The-Most-Useless-Machine/](https://www.instructables.com/id/The-Most-Useless-Machine/)
+
+### TYPE 2:
 
 ![fig](https://hackster.imgix.net/uploads/attachments/298665/FBU6X85J20P6H96.LARGE.jpg?auto=compress%2Cformat&w=1280&h=960&fit=max)
 
