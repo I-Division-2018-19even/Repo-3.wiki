@@ -46,9 +46,11 @@ The computer always plays first. This decision alone, makes the game much easier
 
 link1:[https://create.arduino.cc/projecthub/nickthegreek82/arduino-touch-tic-tac-toe-game-792816?ref=tag&ref_id=games&offset=10](https://create.arduino.cc/projecthub/nickthegreek82/arduino-touch-tic-tac-toe-game-792816?ref=tag&ref_id=games&offset=10)
 link2:
-### TYPE 3 : Arduino Based Dancing Light
+### TYPE 3 : Arduino Based Musical Strip
 
-![fig 3](https://hackster.imgix.net/uploads/attachments/359671/1_SGUOMosGKH.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
+![fig 3](https://hackster.imgix.net/uploads/attachments/391591/screen_shot_2017-12-08_at_11_00_05_am_OmlJE76dy1.png?auto=compress%2Cformat&w=900&h=675&fit=min)
+
+
 
 ## working:
 
@@ -59,6 +61,13 @@ Repeats the same 11 LED pattern across the strip (but morphs the colors and flip
 As it gets louder, the pattern chases along the strip.
 At the loudest, it strobes white briefly.
 You need to test out the pink noise to get it tuned correctly. this changes from board to board.
+
+### Components:
+
+1. Arduino Nano (or any equally small Arduino type).
+1. Sound Detector Module.
+1. 5 volt power supply (or 12 volt with Stepdown Module)
+1. Individually Addressable LED strips 60 leds per. meter
 
 
 
