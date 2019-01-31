@@ -49,3 +49,10 @@ link2:
 ### TYPE 3 : Arduino Based Dancing Light
 
 ![fig 3](https://hackster.imgix.net/uploads/attachments/359671/1_SGUOMosGKH.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
+
+## Components
+
+1.Arduino Nano (or any equally small Arduino type) 
+2.Sound Detector Module 
+3. 5 volt power supply (or 12 volt with Stepdown Module)
+4.Individually Addressable LED strips 60 leds per. meter 
