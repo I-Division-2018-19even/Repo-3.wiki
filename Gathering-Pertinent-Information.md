@@ -72,4 +72,9 @@ You need to test out the pink noise to get it tuned correctly. this changes from
 
 
 
+![fig 4](https://hackster.imgix.net/uploads/attachments/508419/img_5252_2pUncFVJSR.jpg?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+![fig 5](https://hackster.imgix.net/uploads/attachments/508423/img_5246_FtUkJ0gPb4.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+
   
