@@ -2,8 +2,8 @@
 A useless machine is a device which has a function but no direct purpose or devices which have no function or which malfunction are not considered to be "useless machines".
 
 # EXISTING MACHINES:
-### TYPE 1:
-
+### TYPE 1:  The ultimate useless machine
+ 
 ![fig 1.1-useless box](https://cdn.instructables.com/F33/UAO2/ILY0RL2P/F33UAO2ILY0RL2P.LARGE.jpg?auto=webp&width=432&crop=3:2)
 
 ## Working:
@@ -27,10 +27,10 @@ link1:   [https://www.youtube.com/watch?v=jh86qheC2Es](https://www.youtube.com/w
 
 ![fig](https://hackster.imgix.net/uploads/attachments/298665/FBU6X85J20P6H96.LARGE.jpg?auto=compress%2Cformat&w=1280&h=960&fit=max)
 
- ##Working: 
+ ## Working: 
 The computer always plays first. This decision alone, makes the game much easier for the Arduino to win. The first move is always a corner. The, second move for the Arduino is also a random corner from the remaining without caring about the player move at all. From this point on, the Arduino first checks if the player can win in the next move and blocks that move. If the player can’t win in a single move, it plays a corner move if it is available or a random one from the remaining. That’s it, this simple algorithm can beat the human player every time or at the worst case scenario the game will result in a draw. This is not the best tic tac toe game algorithm, but one of the simplest.
 
-##Components:
+## Components:
 
 1. Parts and consumables
 2. One perf board (or strip board)
