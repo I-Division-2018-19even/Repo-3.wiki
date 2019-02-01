@@ -1,7 +1,9 @@
 # Problem defination
 
 
-##Case Study
+### Case Study
+
+
 1.Need statement: Useless Machine
 
 2.Members: 
@@ -35,6 +37,9 @@ OBJECTIVE|SAFETY|USER-FRIENDLY|EFFICIENT|AFFORDABLE|SCORE
 -|-|-|-|-|-
 SAFETY|****|0|0|1|1
 USER-FRIENDLY|1|****|1|1|0|2
+EFFICIENT|1|0|****|0|1
+AFFORDABLE|0|0|1|****|1
+
 
 
 
