@@ -1,5 +1,15 @@
 # Problem defination
 
+
+##Case Study
+1.Need statement: Useless Machine
+
+2.Members: 
+
+3.Clients: 
+
+4.Benefitters:Employees 
+
 SR.NO.|QUESTION|ANSWER|CATEGORY
 -|-|-|-
 1|What should be the type of the machine?|Entertainer|Objective
