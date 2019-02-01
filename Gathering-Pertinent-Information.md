@@ -1,4 +1,7 @@
-# NEED STATEMENT: USELESS MACHINE:
+# NEED STATEMENT:
+There is a need for innovative useless machine as an entertainment source in a company workplace. Company management expects the machine to aid for stress relieving of there employees.
+ 
+# USELESS MACHINE:
 A useless machine is a device which has a function but no direct purpose or devices which have no function or which malfunction are not considered to be "useless machines".
 
 # EXISTING MACHINES:
@@ -46,11 +49,10 @@ The computer always plays first. This decision alone, makes the game much easier
 
 link1:[https://create.arduino.cc/projecthub/nickthegreek82/arduino-touch-tic-tac-toe-game-792816?ref=tag&ref_id=games&offset=10](https://create.arduino.cc/projecthub/nickthegreek82/arduino-touch-tic-tac-toe-game-792816?ref=tag&ref_id=games&offset=10)
 link2:
+
 ### TYPE 3 : Arduino Based Musical Strip
 
 ![fig 3](https://hackster.imgix.net/uploads/attachments/391591/screen_shot_2017-12-08_at_11_00_05_am_OmlJE76dy1.png?auto=compress%2Cformat&w=900&h=675&fit=min)
-
-
 
 ## working:
 
