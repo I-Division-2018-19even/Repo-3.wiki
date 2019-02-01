@@ -18,3 +18,27 @@ SR.NO.|OBJECTIVE AND FROM THE LIT SURVEY|REQUIREMENTS
 1|Based on the cost of the competing machines in the market|Cost of the machine should be between 3000 to 4000
 2|Based on the size of the available machines in the market|About 1 to 2 feet
 
+
+### Pairwise comparison table:
+
+OBJECTIVE|SAFETY|USER-FRIENDLY|EFFICIENT|AFFORDABLE|SCORE
+-|-|-|-|-|-
+SAFETY|****|0|0|1|1
+USER-FRIENDLY|1|****|1|1|0|2
+
+
+
+
+
+
+
+### LIST OF OBJECTIVE:
+1.Stress reliever
+
+2.User friendly
+
+3.Safe
+
+4.MObile
+
+5.Entertainer
