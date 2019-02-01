@@ -83,4 +83,8 @@ link 1:https://create.arduino.cc/projecthub
 ![fig 5](https://hackster.imgix.net/uploads/attachments/508423/img_5246_FtUkJ0gPb4.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
 
 
-  
+DIY'S:[https://www.youtube.com/watch?v=cpdjQ0gheDQ](https://www.youtube.com/watch?v=cpdjQ0gheDQ)
+ 
+     :[https://www.youtube.com/watch?v=Dt2tur7tH5s](https://www.youtube.com/watch?v=Dt2tur7tH5s)
+
+     :[https://www.youtube.com/watch?v=6cQCc-Zr1gg](https://www.youtube.com/watch?v=6cQCc-Zr1gg)
