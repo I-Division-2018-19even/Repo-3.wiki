@@ -97,3 +97,5 @@ Everyone know what is a fidget spinner. A lot of you might have one. And this is
 5. two zip ties
 
 link1: https://www.instructables.com/id/Fidget-Spinning-Robot/    
+
+# DIY Projects
