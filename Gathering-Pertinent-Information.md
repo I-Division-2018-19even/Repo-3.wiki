@@ -133,3 +133,6 @@ Tools
 ### Construction
    Take a popsicle stick and begin shaving down the sides with the blade of an x--acto knife until you get an arrow-like shape. Roughen it up with an x-acto blade to increase surface area for glue bonding.
  Glue this pointer to the servo horn with hot glue. Connect the red wire of the servo motor to 5V.Connect the black wire of the servo motor to GND. Connect the white wire of the servo motor to pin 9 on the Arduino.Connect the top pin of the sensor to 3.3V. Connect the bottom pin of the sensor to ground.Connect the middle pin of the sensor to pin A0 on the Arduino.Take the lid of a box and tape the Arduino on it securely. Then snake the wires through a notch. Add some paper and draw the different moods from sad to neutral to angry. Glue the servo to the base of the box with the pointer pointing at neutral.
+
+## 3.Stroboscope
+   [https://youtu.be/VHGHCx4TX5Q](link:)
