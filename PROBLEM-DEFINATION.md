@@ -52,8 +52,15 @@ AFFORDABLE|0|0|1|****|1
 
 2.User friendly
 
-3.Safe
+3.Safety
 
-4.MObile
+4.Mobile
 
 5.Entertainer
+
+
+### Problem definition version 1.1
+
+
+Design an innovative useless machine as an entertainment source and stress reliever in a company workplace.
+It should be user-friendly and should be safe enough to use.It should be mobile in nature.
