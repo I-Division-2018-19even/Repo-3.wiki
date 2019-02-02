@@ -17,10 +17,10 @@ SR.NO.|QUESTION|ANSWER|CATEGORY
 1|What should be the type of the machine?|Entertainer|Objective
 2|What should be the size of the machine?|2 Feet|Objective
 3|Should the machine be mobile or stationary?|Mobile|Objective
-4|How much can it cost upto?|About 4000 Rs|Constraint
+4|How much can it cost up to?|About 4000 Rs|Constraint
 5|What is the expected functioning time?|About 3 hours|Constraint
-6|
-8|In what way should the machine behave?||Function
+6|What amount of weight can it balance?|About 10 gms|Function
+7|In what way should the machine behave?||Function
 9|What additional features do you expect in it?||Function
 
 ## Requirement table from survey:
