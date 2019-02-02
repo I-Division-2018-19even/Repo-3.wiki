@@ -77,17 +77,19 @@ You need to test out the pink noise to get it tuned correctly. this changes from
 link 1:https://create.arduino.cc/projecthub
 
 
-### TYPE 4:Arduino tringent, the $15 Wall Plotter
+### TYPE 4: Fidget spinning Bot
 
+![Fig 4](https://cdn.instructables.com/FVU/2B21/J44FN57I/FVU2B21J44FN57I.LARGE.jpg?auto=webp&width=933)
 
+## Working:
+Everyone know what is a fidget spinner. A lot of you might have one. And this is the result of our build, INFINITY SPINNING FOREVER! You don't need to waste your time on spinning a fidget spinner because you have a robot that will do this for you.
 
-![fig 4](https://hackster.imgix.net/uploads/attachments/508419/img_5252_2pUncFVJSR.jpg?auto=compress%2Cformat&w=680&h=510&fit=max)
+## Components:
 
-![fig 5](https://hackster.imgix.net/uploads/attachments/508423/img_5246_FtUkJ0gPb4.JPG?auto=compress%2Cformat&w=680&h=510&fit=max)
+1. Arduino
+2. 2 servo motors
+3. M10 Screw with 2 nuts and 2 washers
+4. two M2 screw
+5. two zip ties
 
-
-DIY'S:[https://www.youtube.com/watch?v=cpdjQ0gheDQ](https://www.youtube.com/watch?v=cpdjQ0gheDQ)
-
- diy2:[https://www.youtube.com/watch?v=Dt2tur7tH5s](https://www.youtube.com/watch?v=Dt2tur7tH5s)
-
- diy3:[https://www.youtube.com/watch?v=6cQCc-Zr1gg](https://www.youtube.com/watch?v=6cQCc-Zr1gg)
+link1: https://www.instructables.com/id/Fidget-Spinning-Robot/    
