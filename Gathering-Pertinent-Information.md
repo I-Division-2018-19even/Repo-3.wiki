@@ -99,3 +99,15 @@ Everyone know what is a fidget spinner. A lot of you might have one. And this is
 link1: https://www.instructables.com/id/Fidget-Spinning-Robot/    
 
 # DIY Projects
+
+## 1.Advanced Useless Machine
+
+![Fig 1](https://cdn.instructables.com/FQT/JREU/IF9TA987/FQTJREUIF9TA987.LARGE.jpg)
+
+Parts Used:
+- Old inkjet printer
+- 8 Standard switches
+- RC-Servo 
+- ATmega8
+- L293D
+- L7805
