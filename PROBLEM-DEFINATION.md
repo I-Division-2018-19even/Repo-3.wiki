@@ -21,7 +21,8 @@ SR.NO.|QUESTION|ANSWER|CATEGORY
 5|What is the expected functioning time?|About 3 hours|Constraint
 6|What can be its power consumption?|About 3000 watt|Constraint
 7|Should it have any movable components?|Yes|Function
-8|
+8|In what way should the machine behave?||Function
+9|What additional features do you expect in it?||Function
 
 ## Requirement table from survey:
 
