@@ -87,7 +87,7 @@ It should be user-friendly and all the age groups can be entertained.It should b
 ### Problem definition version 1.3 :
 
 Design an innovative useless machine as an entertainment source and stress reliever in a company workplace.
-It should be user-friendly and all the age groups can be entertained.It should be mobile in nature.The machine must be affordable and should cost arround 4000 Rs.And the functioning time of the machine should be arround 3 hours.The size of the machine should be feasible and easy enough to move.The weight upto 10 gms should be balanced by the machine.It should have a notification system to notify when the objects falls off.
+It should be user-friendly and all the age groups can be entertained.It should be mobile in nature.The machine must be affordable and should cost arround 4000 Rs.And the functioning time of the machine should be arround 3 hours.The size of the machine should be feasible and easy enough to move.The weight upto 10 gms should be balanced by the machine.It should have a notification system to notify when the objects falls off.The machine should be capable enough to do the same activities even on the uneven planes.
 
 
 
