@@ -26,7 +26,7 @@ link1:   [https://www.youtube.com/watch?v=jh86qheC2Es](https://www.youtube.com/w
 
  link2:  [https://www.instructables.com/id/The-Most-Useless-Machine/](https://www.instructables.com/id/The-Most-Useless-Machine/)
 
-### TYPE 2:
+### TYPE 2:  The ON-OFF useless machine
 
 ![Fig 2](https://cdn.instructables.com/FS9/10RU/HRGNRAA0/FS910RUHRGNRAA0.LARGE.jpg)
 
@@ -37,6 +37,20 @@ Power is split by the Branch module to both the toggle switch and the roller swi
 Then, both switches feed into the "Double OR" module. This means that if either switch is on, then power is supplied to the rest of the circuit. 
 The servo motor is configured to swing, so when the toggle switch is turned on, the servo swings the shutoff arm to turn off the toggle switch. 
 At the same time, the servo triggers the roller switch, so the servo continues to run. When the servo swings back to its original position, the roller switch is turned off, thus turning the entire machine off. 
+
+## Components:
+You need the following components : 
+1. Power (any of the power modules will do) 
+2. Branch 
+3. Roller Switch 
+4. 2 Wires 
+5. Servo Motor 
+6. Double OR 
+7. Toggle Switch 
+
+link1: https://youtu.be/lk7akG23IHA
+
+link2: https://www.instructables.com/id/Most-Useless-Machine-littleBits-Edition/
 
 
 ### TYPE 3 : Arduino Based Musical Strip
