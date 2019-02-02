@@ -6,7 +6,7 @@
 
 1.Need statement: Useless Machine
 
-2.Members: Atharv Paramane(915),Archana badagi(905),Aprajit Katiyar(943),Gunjan Mahajan(938)
+2.Members: Atharv Paramane(915),Archana Badagi(905),Aprajit Katiyar(943),Gunjan Mahajan(938)
 
 3.Clients: Prof.Manikanta.Pujar
 
@@ -15,13 +15,14 @@
 SR.NO.|QUESTION|ANSWER|CATEGORY
 -|-|-|-
 1|What should be the type of the machine?|Entertainer|Objective
-2|What should be the size of the machine?|2 Feet|Objective
+2|What age group will be benefitted(user-friendly?)|User-friendly|Objective
 3|Should the machine be mobile or stationary?|Mobile|Objective
 4|How much can it cost up to?|About 4000 Rs|Constraint
+5|What should be the size of the machine?|2 Feet|Constraint
 5|What is the expected functioning time?|About 3 hours|Constraint
 6|What amount of weight can it balance?|About 10 gms|Function
 7|Should the machine notify when the object falls?|Yes|Function 
-8|Should it balance on the uneven surface?|Yes|
+8|Should it balance on the uneven surface?|Yes|Function
 
 
 ## Requirement table from survey:
@@ -30,17 +31,17 @@ SR.NO.|OBJECTIVE AND FROM THE LIT SURVEY|REQUIREMENTS
 -|-|-
 1|Based on the cost of the competing machines in the market|Cost of the machine should be between 3000 to 4000
 2|Based on the size of the available machines in the market|About 1 to 2 feet
+3|Based on the expected functioning time of the available machines in the market|2 to 3 hours
+4|Based on the balancing weight of the available machines in the market|8 to 10 grams 
 
 
 ### Pairwise comparison table:
 
-OBJECTIVE|SAFETY|USER-FRIENDLY|EFFICIENT|AFFORDABLE|SCORE
+OBJECTIVE|ENTERTAINER|USER-FRIENDLY|MOBILITY|SCORE
 -|-|-|-|-|-
-SAFETY|****|0|0|1|1
+ENTERTAINER|****|0|0|1|1
 USER-FRIENDLY|1|****|1|1|0|2
-EFFICIENT|1|0|****|0|1
-AFFORDABLE|0|0|1|****|1
-
+MOBILITY|1|0|****|0|1
 
 
 
