@@ -1,5 +1,9 @@
 # NEED STATEMENT:
 There is a need for innovative useless machine as an entertainment source in a company workplace. Company management expects the machine to aid for stress relieving of there employees.
+Useless machine is any gadget which has no purpose. It could be an engineering joke or have an recreational aspect without any application.
+
+## Sources
+Internet, Online and technical blogs, YouTube videos.
  
 # USELESS MACHINE:
 A useless machine is a device which has a function but no direct purpose or devices which have no function or which malfunction are not considered to be "useless machines".
