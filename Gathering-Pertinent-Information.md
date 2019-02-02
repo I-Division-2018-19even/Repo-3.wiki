@@ -103,6 +103,9 @@ link1: https://www.instructables.com/id/Fidget-Spinning-Robot/
 ## 1.Advanced Useless Machine
 
 ![Fig 1](https://cdn.instructables.com/FQT/JREU/IF9TA987/FQTJREUIF9TA987.LARGE.jpg)
+ power supply 12V,connected by the L298 driver to stepper motor.  
+5V to supply logic part and servos. tests on a breadboard.
+Program on Atmega written in Arduino IDE (program code) In a large summary, box starts its operation in position "0", while holding the contactor. when is more switches on , flap does not close. If it turn of all the switches flap closes and a few empty loops scanning, arm returns to position "0".
 
 Parts Used:
 - Old inkjet printer
