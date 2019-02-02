@@ -122,6 +122,15 @@ Parts Used:
 ![Fig 2](https://cdn.instructables.com/FJZ/LKDJ/J6IF6DOX/FJZLKDJJ6IF6DOX.LARGE.jpg)
 
 There are studies thats show that mood affects the body temperature of a person. This projects uses a temperature sensor to sense the body temperatures of a person and guess the corresponding mood.
+## Components required
+* Arduino 
+* Servo motor
+* Temperature sensor - TMP36
+* Popsicle
+* Box
+Tools
+* Blade 
+* Glue gun and Glue sticks
 
 ### Construction
    Take a popsicle stick and begin shaving down the sides with the blade of an x--acto knife until you get an arrow-like shape. Roughen it up with an x-acto blade to increase surface area for glue bonding.
