@@ -28,27 +28,16 @@ link1:   [https://www.youtube.com/watch?v=jh86qheC2Es](https://www.youtube.com/w
 
 ### TYPE 2:
 
-![fig](https://hackster.imgix.net/uploads/attachments/298665/FBU6X85J20P6H96.LARGE.jpg?auto=compress%2Cformat&w=1280&h=960&fit=max)
+![Fig 2](https://cdn.instructables.com/FS9/10RU/HRGNRAA0/FS910RUHRGNRAA0.LARGE.jpg)
 
- ## Working: 
-The computer always plays first. This decision alone, makes the game much easier for the Arduino to win. The first move is always a corner. The, second move for the Arduino is also a random corner from the remaining without caring about the player move at all. From this point on, the Arduino first checks if the player can win in the next move and blocks that move. If the player can’t win in a single move, it plays a corner move if it is available or a random one from the remaining. That’s it, this simple algorithm can beat the human player every time or at the worst case scenario the game will result in a draw. This is not the best tic tac toe game algorithm, but one of the simplest.
+## Working:
 
-## Components:
+The theory behind this setup is straightforward due to the functions of the littleBits modules. 
+Power is split by the Branch module to both the toggle switch and the roller switch. At first, both switches are off. 
+Then, both switches feed into the "Double OR" module. This means that if either switch is on, then power is supplied to the rest of the circuit. 
+The servo motor is configured to swing, so when the toggle switch is turned on, the servo swings the shutoff arm to turn off the toggle switch. 
+At the same time, the servo triggers the roller switch, so the servo continues to run. When the servo swings back to its original position, the roller switch is turned off, thus turning the entire machine off. 
 
-1. Parts and consumables
-2. One perf board (or strip board)
-3. Nine bicoloured LEDs, common cathode
-4. Nine identical resistors, in the 100-220 ohm range
-5. Six identical resistors, in the 10kohm - 500kohm range
-6. One single pole, double throw switch
-7. A bunch of header pins
-8. A bunch of electrical wire
-9. One small square sheet of transparent acrylic, ~ 1 mm thick, 8 cm on the side
-10. Clear sticky tape
-11. Heatshrinks (optional)
-
-link1:[https://create.arduino.cc/projecthub/nickthegreek82/arduino-touch-tic-tac-toe-game-792816?ref=tag&ref_id=games&offset=10](https://create.arduino.cc/projecthub/nickthegreek82/arduino-touch-tic-tac-toe-game-792816?ref=tag&ref_id=games&offset=10)
-link2:
 
 ### TYPE 3 : Arduino Based Musical Strip
 
