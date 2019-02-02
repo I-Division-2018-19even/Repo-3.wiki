@@ -43,20 +43,12 @@ ENTERTAINER|****|1|1|2
 USER-FRIENDLY|0|****|1|1
 MOBILITY|1|0|****|1
 
-
-
-
-
-
-
 ### LIST OF OBJECTIVE:
 1.Stress reliever
 
 2.User friendly
 
-3.Safety
-
-4.Mobile
+3.Mobile
 
 5.Entertainer
 
@@ -65,4 +57,13 @@ MOBILITY|1|0|****|1
 
 
 Design an innovative useless machine as an entertainment source and stress reliever in a company workplace.
-It should be user-friendly and should be safe enough to use.It should be mobile in nature.
+It should be user-friendly and all the age groups can be entertained.It should be mobile in nature.
+
+
+### LIST OF CONSTRAINT:
+
+1.Affordable
+
+2.Functioning time
+
+3.Feasible size
