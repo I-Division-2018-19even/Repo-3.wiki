@@ -10,7 +10,7 @@
 
 3.Clients: Prof.Manikanta.Pujar
 
-4.Benefitters:Employees 
+4.Benefitters: Employees 
 
 SR.NO.|QUESTION|ANSWER|CATEGORY
 -|-|-|-
@@ -20,8 +20,9 @@ SR.NO.|QUESTION|ANSWER|CATEGORY
 4|How much can it cost up to?|About 4000 Rs|Constraint
 5|What is the expected functioning time?|About 3 hours|Constraint
 6|What amount of weight can it balance?|About 10 gms|Function
-7|In what way should the machine behave?||Function
-9|What additional features do you expect in it?||Function
+7|Should the machine notify when the object falls?|Yes|Function 
+8|Should it balance on the uneven surface?|Yes|
+
 
 ## Requirement table from survey:
 
