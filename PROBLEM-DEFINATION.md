@@ -6,9 +6,9 @@
 
 1.Need statement: Useless Machine
 
-2.Members: 
+2.Members: Atharv Paramane(915),Archana badagi(905),Aprajit Katiyar(943),Gunjan Mahajan(938)
 
-3.Clients: 
+3.Clients: Prof.Manikanta.Pujar
 
 4.Benefitters:Employees 
 
