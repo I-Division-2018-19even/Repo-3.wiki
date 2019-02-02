@@ -10,8 +10,7 @@ A useless machine is a device which has a function but no direct purpose or devi
 
 # EXISTING MACHINES:
 ### TYPE 1:  The ultimate useless machine
- 
-![fig 1.1-useless box](https://cdn.instructables.com/F33/UAO2/ILY0RL2P/F33UAO2ILY0RL2P.LARGE.jpg?auto=webp&width=432&crop=3:2)
+ ![Fig 1](https://cdn.instructables.com/F33/UAO2/ILY0RL2P/F33UAO2ILY0RL2P.LARGE.jpg)
 
 ## Working:
 When idle, the circuitry is fully powered down. The toggle is “Reverse” direction, and the micro-switch is being held in the off position by the servo arm.
@@ -26,9 +25,7 @@ When the toggle gets switched “OFF” it actually reverses the motor’s direc
 3. SPDT Micro-Switch (Just about any with 3 pins and a lever should work.)
 4. Gear Motor
 
-link1:   [https://www.youtube.com/watch?v=jh86qheC2Es](https://www.youtube.com/watch?v=jh86qheC2Es)
-
- link2:  [https://www.instructables.com/id/The-Most-Useless-Machine/](https://www.instructables.com/id/The-Most-Useless-Machine/)
+link1:  [https://www.instructables.com/id/The-Most-Useless-Machine/](https://www.instructables.com/id/The-Most-Useless-Machine/)
 
 ### TYPE 2:  The ON-OFF useless machine
 
@@ -94,9 +91,7 @@ Everyone know what is a fidget spinner. A lot of you might have one. And this is
 2. 2 servo motors
 3. M10 Screw with 2 nuts and 2 washers
 4. two M2 screw
-5. two zip ties
 
-link1: https://www.instructables.com/id/Fidget-Spinning-Robot/    
 
 # DIY Projects
 
@@ -117,7 +112,7 @@ Parts Used:
 - L293D
 - L7805
 
-link:[https://makezine.com/projects/the-most-useless-machine/](link:)
+
 
 
 ## 2.Mood Cue
