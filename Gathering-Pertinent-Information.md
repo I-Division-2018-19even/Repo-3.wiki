@@ -103,7 +103,9 @@ link1: https://www.instructables.com/id/Fidget-Spinning-Robot/
 ## 1.Advanced Useless Machine
 
 ![Fig 1](https://cdn.instructables.com/FQT/JREU/IF9TA987/FQTJREUIF9TA987.LARGE.jpg)
- power supply 12V,connected by the L298 driver to stepper motor.  
+ 
+
+Power supply 12V,connected by the L298 driver to stepper motor.  
 5V to supply logic part and servos. tests on a breadboard.
 Program on Atmega written in Arduino IDE (program code) In a large summary, box starts its operation in position "0", while holding the contactor. when is more switches on , flap does not close. If it turn of all the switches flap closes and a few empty loops scanning, arm returns to position "0".
 
@@ -114,3 +116,13 @@ Parts Used:
 - ATmega8
 - L293D
 - L7805
+
+## 2.Mood Cue
+     A Scientific Temperature-mood-coorelation
+![Fig 2](https://cdn.instructables.com/FJZ/LKDJ/J6IF6DOX/FJZLKDJJ6IF6DOX.LARGE.jpg)
+
+There are studies thats show that mood affects the body temperature of a person. This projects uses a temperature sensor to sense the body temperatures of a person and guess the corresponding mood.
+
+### Construction
+   Take a popsicle stick and begin shaving down the sides with the blade of an x--acto knife until you get an arrow-like shape. Roughen it up with an x-acto blade to increase surface area for glue bonding.
+ Glue this pointer to the servo horn with hot glue. Connect the red wire of the servo motor to 5V.Connect the black wire of the servo motor to GND. Connect the white wire of the servo motor to pin 9 on the Arduino.Connect the top pin of the sensor to 3.3V. Connect the bottom pin of the sensor to ground.Connect the middle pin of the sensor to pin A0 on the Arduino.Take the lid of a box and tape the Arduino on it securely. Then snake the wires through a notch. Add some paper and draw the different moods from sad to neutral to angry. Glue the servo to the base of the box with the pointer pointing at neutral. 
