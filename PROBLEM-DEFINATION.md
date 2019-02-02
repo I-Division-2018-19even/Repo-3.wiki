@@ -75,3 +75,8 @@ Design an innovative useless machine as an entertainment source and stress relie
 It should be user-friendly and all the age groups can be entertained.It should be mobile in nature.The machine must be affordable and should cost arround 4000 Rs.And the functioning time of the machine should be arround 3 hours.The size of the machine should be feasible and easy enough to move.
 
 
+### LIST OF FUNCTIONS:
+
+1.
+2.
+3.
