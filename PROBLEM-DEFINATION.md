@@ -77,6 +77,16 @@ It should be user-friendly and all the age groups can be entertained.It should b
 
 ### LIST OF FUNCTIONS:
 
-1.
-2.
-3.
+1.Weight balance
+
+2.Notification
+
+3.Uneven surface balancing
+
+
+### Problem definition version 1.3 :
+
+
+
+
+  
