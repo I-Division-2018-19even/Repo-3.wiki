@@ -92,9 +92,8 @@ Everyone know what is a fidget spinner. A lot of you might have one. And this is
 3. M10 Screw with 2 nuts and 2 washers
 4. two M2 screw
 
-[https://www.instructables.com/id/Fidget-Spinning-Robot/](https://www.instructables.com/id/Fidget-Spinning-Robot/)
 
 # DIY Projects
 
 
-[link1:](https://www.instructables.com/id/Stroboscope-zoetrope-using-Arduino-and-a-broken-/)
+[https://www.instructables.com/id/Stroboscope-zoetrope-using-Arduino-and-a-broken-/](https://www.instructables.com/id/Stroboscope-zoetrope-using-Arduino-and-a-broken-/)
