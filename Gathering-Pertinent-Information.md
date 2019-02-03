@@ -115,6 +115,6 @@ Arduino| Arduino boards are able to read inputs - light on a sensor, a finger on
 
 6. [https://www.youtube.com/watch?v=MiG13q79iQE](https://www.youtube.com/watch?v=MiG13q79iQE)
 
-7.[https://youtu.be/-9eaS3YhXa4](https://youtu.be/-9eaS3YhXa4)
+7. [https://youtu.be/-9eaS3YhXa4](https://youtu.be/-9eaS3YhXa4)
 
 8.
