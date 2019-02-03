@@ -12,6 +12,8 @@ A useless machine is a device which has a function but no direct purpose or devi
 ### TYPE 1:  The ultimate useless machine
  ![Fig 1](https://cdn.instructables.com/F33/UAO2/ILY0RL2P/F33UAO2ILY0RL2P.LARGE.jpg)
 
+fig:1
+
 ## Working:
 When idle, the circuitry is fully powered down. The toggle is “Reverse” direction, and the micro-switch is being held in the off position by the servo arm.
 
@@ -81,7 +83,8 @@ link 1:[https://create.arduino.cc/projecthub/buzzandy/music-reactive-led-strip-5
 ### TYPE 4: Fidget spinning Bot
 
 ![Fig 4](https://cdn.instructables.com/FVU/2B21/J44FN57I/FVU2B21J44FN57I.LARGE.jpg?auto=webp&width=933)
-
+ 
+fig:4
 ## Working:
 Everyone know what is a fidget spinner. A lot of you might have one. And this is the result of our build, INFINITY SPINNING FOREVER! You don't need to waste your time on spinning a fidget spinner because you have a robot that will do this for you.
 
