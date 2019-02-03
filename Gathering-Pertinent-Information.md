@@ -97,9 +97,6 @@ Everyone know what is a fidget spinner. A lot of you might have one. And this is
 
 [https://www.instructables.com/id/Fidget-Spinning-Robot/](https://www.instructables.com/id/Fidget-Spinning-Robot/)
 
-Components|working principle|links
--|-|-| 
-Arduino| Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online.|https://www.arduino.cc/en/Guide/Introduction 
 
 # DIY Projects
 
@@ -118,3 +115,8 @@ Arduino| Arduino boards are able to read inputs - light on a sensor, a finger on
 7. [https://youtu.be/-9eaS3YhXa4](https://youtu.be/-9eaS3YhXa4)
 
 8.
+
+Components|working principle|links
+-|-|-| 
+Arduino| Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online.|https://www.arduino.cc/en/Guide/Introduction 
+servo motor|A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.|https://en.wikipedia.org/wiki/Servomotor
