@@ -75,7 +75,7 @@ You need to test out the pink noise to get it tuned correctly. this changes from
 1. 5 volt power supply (or 12 volt with Stepdown Module)
 1. Individually Addressable LED strips 60 leds per. meter
 
-link 1:https://create.arduino.cc/projecthub
+link 1:[https://create.arduino.cc/projecthub/buzzandy/music-reactive-led-strip-5645ed?ref=search&ref_id=arduino%20based%20music%20strip&offset=2](https://create.arduino.cc/projecthub/buzzandy/music-reactive-led-strip-5645ed?ref=search&ref_id=arduino%20based%20music%20strip&offset=2)
 
 
 ### TYPE 4: Fidget spinning Bot
