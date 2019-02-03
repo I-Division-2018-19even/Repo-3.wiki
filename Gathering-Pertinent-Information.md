@@ -103,9 +103,9 @@ arduino|
 
 # DIY Projects
 
-
-1. [https://www.instructables.com/id/Stroboscope-zoetrope-using-Arduino-and-a-broken-/]
-(https://www.instructables.com/id/Stroboscope-zoetrope-using-Arduino-and-a-broken-/)
+1.(https://www.instructables.com/id/Stroboscope-zoetrope-using-Arduino-and-a-broken-/)
 2. [https://www.instructables.com/id/Pretty-Useless-Machine/](https://www.instructables.com/id/Pretty-Useless-Machine/)
 3. [https://www.instructables.com/id/Advanced-useless-machine/](https://www.instructables.com/id/Advanced-useless-machine/)
 4. [https://www.instructables.com/id/Useless-Box-4/](https://www.instructables.com/id/Useless-Box-4/)
+5. [https://www.youtube.com/watch?v=sAPGw0SD1DE](https://www.youtube.com/watch?v=sAPGw0SD1DE)
+6. [https://www.youtube.com/watch?v=MiG13q79iQE](https://www.youtube.com/watch?v=MiG13q79iQE)
