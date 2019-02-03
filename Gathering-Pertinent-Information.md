@@ -96,6 +96,8 @@ Everyone know what is a fidget spinner. A lot of you might have one. And this is
 4. two M2 screw
 
 [https://www.instructables.com/id/Fidget-Spinning-Robot/](https://www.instructables.com/id/Fidget-Spinning-Robot/)
+ 
+Arduino| Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online.|https://www.arduino.cc/en/Guide/Introduction 
 
 # DIY Projects
 
