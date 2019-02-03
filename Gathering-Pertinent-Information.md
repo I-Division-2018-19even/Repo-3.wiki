@@ -1,4 +1,4 @@
-* # NEED STATEMENT:
+ # NEED STATEMENT:
 There is a need for innovative useless machine as an entertainment source in a company workplace. Company management expects the machine to aid for stress relieving of there employees.
 Useless machine is any gadget which has no purpose. It could be an engineering joke or have an recreational aspect without any application.
 
@@ -73,9 +73,9 @@ You need to test out the pink noise to get it tuned correctly. this changes from
 ### Components:
 
 1. Arduino Nano (or any equally small Arduino type).
-1. Sound Detector Module.
-1. 5 volt power supply (or 12 volt with Stepdown Module)
-1. Individually Addressable LED strips 60 leds per. meter
+2. Sound Detector Module.
+3. 5 volt power supply (or 12 volt with Stepdown Module)
+4. Individually Addressable LED strips 60 leds per. meter
 
 link 1:[https://create.arduino.cc/projecthub/buzzandy/music-reactive-led-strip-5645ed?ref=search&ref_id=arduino%20based%20music%20strip&offset=2](https://create.arduino.cc/projecthub/buzzandy/music-reactive-led-strip-5645ed?ref=search&ref_id=arduino%20based%20music%20strip&offset=2)
 
@@ -97,13 +97,9 @@ Everyone know what is a fidget spinner. A lot of you might have one. And this is
 
 [https://www.instructables.com/id/Fidget-Spinning-Robot/](https://www.instructables.com/id/Fidget-Spinning-Robot/)
 
-components|working/mechanism/principle|links
--|-|-|
-arduino|
-
 # DIY Projects
 
-1.1. * (https://www.instructables.com/id/Stroboscope-zoetrope-using-Arduino-and-a-broken-/)
+1. (https://www.instructables.com/id/Stroboscope-zoetrope-using-Arduino-and-a-broken-/)
 
 2. [https://www.instructables.com/id/Pretty-Useless-Machine/](https://www.instructables.com/id/Pretty-Useless-Machine/)
 
