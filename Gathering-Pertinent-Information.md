@@ -96,4 +96,8 @@ Everyone know what is a fidget spinner. A lot of you might have one. And this is
 # DIY Projects
 
 
-[https://www.instructables.com/id/Stroboscope-zoetrope-using-Arduino-and-a-broken-/](https://www.instructables.com/id/Stroboscope-zoetrope-using-Arduino-and-a-broken-/)
+1. [https://www.instructables.com/id/Stroboscope-zoetrope-using-Arduino-and-a-broken-/]
+(https://www.instructables.com/id/Stroboscope-zoetrope-using-Arduino-and-a-broken-/)
+2. [https://www.instructables.com/id/Pretty-Useless-Machine/](https://www.instructables.com/id/Pretty-Useless-Machine/)
+3. [https://www.instructables.com/id/Advanced-useless-machine/](https://www.instructables.com/id/Advanced-useless-machine/)
+4. [https://www.instructables.com/id/Useless-Box-4/](https://www.instructables.com/id/Useless-Box-4/)
