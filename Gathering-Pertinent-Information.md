@@ -1,4 +1,4 @@
-# NEED STATEMENT:
+* # NEED STATEMENT:
 There is a need for innovative useless machine as an entertainment source in a company workplace. Company management expects the machine to aid for stress relieving of there employees.
 Useless machine is any gadget which has no purpose. It could be an engineering joke or have an recreational aspect without any application.
 
@@ -103,7 +103,7 @@ arduino|
 
 # DIY Projects
 
-1.(https://www.instructables.com/id/Stroboscope-zoetrope-using-Arduino-and-a-broken-/)
+1.1. * (https://www.instructables.com/id/Stroboscope-zoetrope-using-Arduino-and-a-broken-/)
 
 2. [https://www.instructables.com/id/Pretty-Useless-Machine/](https://www.instructables.com/id/Pretty-Useless-Machine/)
 
@@ -116,3 +116,5 @@ arduino|
 6. [https://www.youtube.com/watch?v=MiG13q79iQE](https://www.youtube.com/watch?v=MiG13q79iQE)
 
 7.[https://youtu.be/-9eaS3YhXa4](https://youtu.be/-9eaS3YhXa4)
+
+8.
