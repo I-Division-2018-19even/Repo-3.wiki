@@ -120,3 +120,4 @@ Components|working principle|links
 -|-|-| 
 Arduino| Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online.|https://www.arduino.cc/en/Guide/Introduction 
 servo motor|A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.|https://en.wikipedia.org/wiki/Servomotor
+gear motor|A gear motor is a specific type of electrical motor that is designed to produce high torque while maintaining a low horsepower, or low speed, motor output.|https://www.doityourself.com/stry/how-a-gear-motor-works
