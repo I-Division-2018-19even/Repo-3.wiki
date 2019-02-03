@@ -97,6 +97,10 @@ Everyone know what is a fidget spinner. A lot of you might have one. And this is
 
 [https://www.instructables.com/id/Fidget-Spinning-Robot/](https://www.instructables.com/id/Fidget-Spinning-Robot/)
 
+components|working/mechanism/principle|links
+-|-|-|
+arduino|
+
 # DIY Projects
 
 
