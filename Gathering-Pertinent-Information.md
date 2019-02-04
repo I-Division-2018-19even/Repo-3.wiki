@@ -116,6 +116,8 @@ Everyone know what is a fidget spinner. A lot of you might have one. And this is
 
 8. [https://www.youtube.com/watch?v=L3l-zJafOnc](https://www.youtube.com/watch?v=L3l-zJafOnc)
 
+9. [https://www.youtube.com/watch?v=3qnU8uD0utM&vl=en](https://www.youtube.com/watch?v=3qnU8uD0utM&vl=en)
+
 Components|working principle|links
 -|-|-| 
 Arduino| Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online.|https://www.arduino.cc/en/Guide/Introduction 
