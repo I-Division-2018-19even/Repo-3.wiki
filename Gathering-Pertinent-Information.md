@@ -145,3 +145,17 @@ Gear motor|A gear motor is a specific type of electrical motor that is designed 
 Toggle switch|Momentary ON describes contacts which interrupt the circuit when the toggle switch is in the normal, open (NO) position. Momentary OFF describes contacts which establish a circuit when the toggle switch is in the normal, closed (NC) position.|[https://www.globalspec.com/learnmore/electrical_electronic_components/switches/toggle_switches](https://www.globalspec.com/learnmore/electrical_electronic_components/switches/toggle_switches)
 Breadboard| A breadboard is a platform you can use to build and test electronic circuits, usually without having to do any soldering. Certain parts of the breadboard are wired together so that electricity can flow from component to component in orderly rows|[https://www.engineersgarage.com/insight/how-breadboard-wor](https://www.engineersgarage.com/insight/how-breadboard-wor)
 7805 IC|7809 Voltage regulator is a type of self-contained fixed linear voltage regulator integrated circuit. The IC belongs to 78xx voltage regulator family which is commonly used as the regulated power supply in electronic circuits |[https://www.electronicshub.org/understanding-7805-ic-voltage-regulator/](https://www.electronicshub.org/understanding-7805-ic-voltage-regulator/)
+
+
+
+
+### COST ESTIMATION:
+
+
+
+SR.N0|PRODUCT|COST
+1|Dc motor|400
+2|Arduino|900
+3|Wire|100
+4|Breadboard|100
+5|
