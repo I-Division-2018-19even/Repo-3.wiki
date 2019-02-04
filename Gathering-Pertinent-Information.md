@@ -114,7 +114,7 @@ Everyone know what is a fidget spinner. A lot of you might have one. And this is
 
 7. [https://youtu.be/-9eaS3YhXa4](https://youtu.be/-9eaS3YhXa4)
 
-8.
+8. [https://www.youtube.com/watch?v=L3l-zJafOnc](https://www.youtube.com/watch?v=L3l-zJafOnc)
 
 Components|working principle|links
 -|-|-| 
