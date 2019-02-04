@@ -37,6 +37,8 @@ link1:  [https://www.instructables.com/id/The-Most-Useless-Machine/](https://www
 
 ![Fig 2](https://cdn.instructables.com/FS9/10RU/HRGNRAA0/FS910RUHRGNRAA0.LARGE.jpg)
 
+fig: 2
+
 ## Working:
 
 The theory behind this setup is straightforward due to the functions of the littleBits modules. 
@@ -63,6 +65,8 @@ link2: https://www.instructables.com/id/Most-Useless-Machine-littleBits-Edition/
 ### TYPE 3 : Arduino Based Musical Strip
 
 ![fig 3](https://hackster.imgix.net/uploads/attachments/391591/screen_shot_2017-12-08_at_11_00_05_am_OmlJE76dy1.png?auto=compress%2Cformat&w=900&h=675&fit=min)
+
+fig: 3
 
 ## working:
 
