@@ -104,35 +104,47 @@ Everyone know what is a fidget spinner. A lot of you might have one. And this is
 
 # DIY Projects
 
-1. (https://www.instructables.com/id/Stroboscope-zoetrope-using-Arduino-and-a-broken-/)
+1.  ### Stroboscope:
+(https://www.instructables.com/id/Stroboscope-zoetrope-using-Arduino-and-a-broken-/)
 
-2. [https://www.instructables.com/id/Pretty-Useless-Machine/](https://www.instructables.com/id/Pretty-Useless-Machine/)
+2. ### Pretty useless machine:
+ [https://www.instructables.com/id/Pretty-Useless-Machine/](https://www.instructables.com/id/Pretty-Useless-Machine/)
 
-3. [https://www.instructables.com/id/Advanced-useless-machine/](https://www.instructables.com/id/Advanced-useless-machine/)
+3. ### Advanced useless machine:
+ [https://www.instructables.com/id/Advanced-useless-machine/](https://www.instructables.com/id/Advanced-useless-machine/)
 
-4. [https://www.instructables.com/id/Useless-Box-4/](https://www.instructables.com/id/Useless-Box-4/)
+4. ### Useless box:
+[https://www.instructables.com/id/Useless-Box-4/](https://www.instructables.com/id/Useless-Box-4/)
 
-5. [https://www.youtube.com/watch?v=sAPGw0SD1DE](https://www.youtube.com/watch?v=sAPGw0SD1DE)
+5. ### Illusion tunnel:
+  [https://www.youtube.com/watch?v=sAPGw0SD1DE](https://www.youtube.com/watch?v=sAPGw0SD1DE)
 
-6. [https://www.youtube.com/watch?v=MiG13q79iQE](https://www.youtube.com/watch?v=MiG13q79iQE)
+6. ### Waiting machine:
+[https://www.youtube.com/watch?v=MiG13q79iQE](https://www.youtube.com/watch?v=MiG13q79iQE)
 
-7. [https://youtu.be/-9eaS3YhXa4](https://youtu.be/-9eaS3YhXa4)
+7. ###[https://youtu.be/-9eaS3YhXa4](https://youtu.be/-9eaS3YhXa4)
 
-8. [https://www.youtube.com/watch?v=L3l-zJafOnc](https://www.youtube.com/watch?v=L3l-zJafOnc)
+8. ### Interactive LED coffee table:
+[https://www.youtube.com/watch?v=L3l-zJafOnc](https://www.youtube.com/watch?v=L3l-zJafOnc)
 
 9. [https://www.youtube.com/watch?v=3qnU8uD0utM&vl=en](https://www.youtube.com/watch?v=3qnU8uD0utM&vl=en)
 
 10. [https://www.youtube.com/watch?v=BXnUckHbPqM](https://www.youtube.com/watch?v=BXnUckHbPqM)
 
-11. [https://www.instructables.com/id/The-useless-alarmed-Coke-can/](https://www.instructables.com/id/The-useless-alarmed-Coke-can/)
+11. ### Useless coke can:
+[https://www.instructables.com/id/The-useless-alarmed-Coke-can/](https://www.instructables.com/id/The-useless-alarmed-Coke-can/)
 
-12. [https://www.instructables.com/id/The-Useless-Machine/](https://www.instructables.com/id/The-Useless-Machine/)
+12.  ### Useless machine:
+[https://www.instructables.com/id/The-Useless-Machine/](https://www.instructables.com/id/The-Useless-Machine/)
 
-13. [https://www.instructables.com/id/Bubble-Machine/](https://www.instructables.com/id/Bubble-Machine/)
+13. ### Bubble-Machine:
+[https://www.instructables.com/id/Bubble-Machine/](https://www.instructables.com/id/Bubble-Machine/)
 
-14. [https://www.instructables.com/id/Drawing-Machine/](https://www.instructables.com/id/Drawing-Machine/)
+14. ### Drawing machine: 
+[https://www.instructables.com/id/Drawing-Machine/](https://www.instructables.com/id/Drawing-Machine/)
 
-15. [https://www.instructables.com/id/How-To-Make-A-Ball-Machine!/](https://www.instructables.com/id/How-To-Make-A-Ball-Machine!/)
+15. ### Ball machine:
+[https://www.instructables.com/id/How-To-Make-A-Ball-Machine!/](https://www.instructables.com/id/How-To-Make-A-Ball-Machine!/)
 
 
 
