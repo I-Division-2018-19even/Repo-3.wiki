@@ -10,19 +10,20 @@
 
 3.Clients: Prof.Manikanta.Pujar
 
-4.Benefitters: Employees 
+4.Benefiters: Employees 
 
 SR.NO.|QUESTION|ANSWER|CATEGORY
 -|-|-|-
  1|What should be the type of the machine?|Entertainer|Objective
  2|What age group will be benefited (user-friendly?)|User-friendly|Objective
  3|Should the machine be mobile or stationary?|Mobile|Objective
- 4|How much can it cost up to?|About 4000 Rs|Constraint
- 5|What should be the size of the machine?|Max 1 Feet|Constraint
- 5|What is the expected functioning time?|About 3 hours|Constraint
- 6|What amount of weight can it balance?|About 10 gms|Function
- 7|Should the machine notify when the object falls?|Yes|Function 
- 8|Should it balance on the uneven surface?|Yes|Function
+ 4|Should it be a stress reliever?|Yes|Objective
+ 5|How much can it cost up to?|About 4000 Rs|Constraint
+ 6|What should be the size of the machine?|Max 1 Feet|Constraint
+ 7|What is the expected functioning time?|About 3 hours|Constraint
+ 8|What amount of weight can it balance?|About 10 gms|Function
+ 9|Should the machine notify when the object falls?|Yes|Function 
+ 10|Should it balance on the uneven surface?|Yes|Function
 
 
 ## Requirement table from survey:
