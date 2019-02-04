@@ -124,6 +124,8 @@ Everyone know what is a fidget spinner. A lot of you might have one. And this is
 
 12. [https://www.instructables.com/id/The-Useless-Machine/](https://www.instructables.com/id/The-Useless-Machine/)
 
+13. [https://www.instructables.com/id/Bubble-Machine/](https://www.instructables.com/id/Bubble-Machine/)
+
 
 
 
