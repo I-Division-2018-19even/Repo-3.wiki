@@ -31,7 +31,11 @@ When the toggle gets switched “OFF” it actually reverses the motor’s direc
 3. SPDT Micro-Switch (Just about any with 3 pins and a lever should work.)
 4. Gear Motor
 
+### Cost estimation: Rs. 2000/-
+
 link1:  [https://www.instructables.com/id/The-Most-Useless-Machine/](https://www.instructables.com/id/The-Most-Useless-Machine/)
+
+
 
 ### TYPE 2:  The ON-OFF useless machine
 
@@ -56,6 +60,8 @@ You need the following components :
 5. Servo Motor 
 6. Double OR 
 7. Toggle Switch 
+
+### Cost estimation: Rs 1500/-
 
 link1: https://youtu.be/lk7akG23IHA
 
@@ -85,6 +91,8 @@ You need to test out the pink noise to get it tuned correctly. this changes from
 3. 5 volt power supply (or 12 volt with Stepdown Module)
 4. Individually Addressable LED strips 60 leds per. meter
 
+## Cost estimation: Rs 500/-
+
 link 1:[https://create.arduino.cc/projecthub/buzzandy/music-reactive-led-strip-5645ed?ref=search&ref_id=arduino%20based%20music%20strip&offset=2](https://create.arduino.cc/projecthub/buzzandy/music-reactive-led-strip-5645ed?ref=search&ref_id=arduino%20based%20music%20strip&offset=2)
 
 
@@ -102,6 +110,8 @@ Everyone know what is a fidget spinner. A lot of you might have one. And this is
 2. 2 servo motors
 3. M10 Screw with 2 nuts and 2 washers
 4. two M2 screw
+
+### Cost estimation: Rs 3000/-
 
 [https://www.instructables.com/id/Fidget-Spinning-Robot/](https://www.instructables.com/id/Fidget-Spinning-Robot/)
 
