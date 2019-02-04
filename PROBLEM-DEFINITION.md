@@ -73,12 +73,10 @@ It should be user-friendly and all the age groups can be entertained.It should b
 
 3.Feasible size
 
-4.Harmless
-
 ### Problem definition version 1.2:
 
 Design an auto balancing innovative machine which serves as an useless machine, entertainment source and a stress reliever in a company workplace.
-It should be user-friendly and all the age groups can be entertained.It should be portable in nature.It should be portable in nature.It should be distractfull and interactive enough to steer themselves from regular stress at a desk .The machine must be affordable and should cost around Rs.4000.And the functioning time of the machine should be around 3 hours.The size of the machine should be feasible and easy enough to move.It should be harmless.
+It should be user-friendly and all the age groups can be entertained.It should be portable in nature.It should be portable in nature.It should be distractfull and interactive enough to steer themselves from regular stress at a desk .The machine must be affordable and should cost around Rs.4000.And the functioning time of the machine should be around 3 hours.The size of the machine should be feasible and easy enough to move.
 
 ### LIST OF FUNCTIONS:
 
