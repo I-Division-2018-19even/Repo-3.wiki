@@ -154,8 +154,12 @@ Breadboard| A breadboard is a platform you can use to build and test electronic 
 
 
 SR.N0|PRODUCT|COST
+-|-|-|
 1|Dc motor|400
 2|Arduino|900
 3|Wire|100
 4|Breadboard|100
-5|
+5|10 LED bulbs|50
+6|30 Resistors|50
+7|Wood board|90
+8|IR sensor|60
