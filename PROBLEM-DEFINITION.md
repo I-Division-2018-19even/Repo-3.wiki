@@ -15,19 +15,17 @@
 SR.NO.|QUESTION|ANSWER|CATEGORY
 -|-|-|-
  1|What should be the type of the machine?|Entertainer|Objective
- 2|What makes you stressed up?|
- 3|What can make you feel relaxed?|
- 4|Do you want the machine to have human interaction?|0
- 2|What age group will be benefited ?|Suitable for the people of age above 22 years|Objective
- 3|Should the machine be portable or stationary?|portable|Objective
- 4|Should it be a stress reliever?|Yes|Objective
- 5|How much can it cost up to?|About 4000 Rs|Constraint
- 6|What should be the size of the machine?|Max 1 Feet|Constraint
- 7|What is the expected functioning time?|About 3 hours|Constraint
- 8|What amount of weight can it balance?|About 10 gms|Function
- 9|Should the machine notify when the object falls?|Yes|Function 
- 10|Should it balance on the uneven surface?|Yes|Function
-
+ 3|What can make you feel relaxed?| Fun sort of stuff that can be controlled|Objective
+ 4|Do you want the machine to have human interaction?|Yes|Objective
+ 5|What sort of entertainment you expect?|Game , music , distracting stuff|Objective
+ 6|What age group will be benefited ?|Suitable for the people of age above 22 years|Objective
+ 7|Should the machine be portable or stationary?|portable|Objective
+ 8|Should it be a stress reliever?|Yes|Objective  5|How much can it cost up to?|About 4000 Rs|Constraint
+ 9|What should be the size of the machine?|Max 1 Feet|Constraint
+ 10|What is the expected functioning time?|About 3 hours|Constraint
+ 11|What amount of weight can it balance?|About 10 gms|Function
+ 12|Should the machine notify when the object falls?|Yes|Function 
+ 13|Should it balance on the uneven surface?|Yes|Function
 
 ## Requirement table from survey:
 
@@ -64,7 +62,7 @@ STRESS RELIEF|1|1|0|****|2
 
 
 Design an innovative useless machine as an entertainment source and stress reliever in a company workplace.
-It should be user-friendly and all the age groups can be entertained.It should be portable in nature.
+It should be user-friendly and all the age groups can be entertained.It should be portable in nature.It should be distractfull and interactive enough to steer themselves from regular stress at a desk job.
 
 
 ### LIST OF CONSTRAINT:
@@ -79,7 +77,7 @@ It should be user-friendly and all the age groups can be entertained.It should b
 ### Problem definition version 1.2:
 
 Design an innovative useless machine as an entertainment source and stress reliever in a company workplace.
-It should be user-friendly and all the age groups can be entertained.It should be mobile in nature.The machine must be affordable and should cost around Rs.4000.And the functioning time of the machine should be around 3 hours.The size of the machine should be feasible and easy enough to move.
+It should be user-friendly and all the age groups can be entertained.It should be portable in nature.It should be portable in nature.It should be distractfull and interactive enough to steer themselves from regular stress at a desk job.The machine must be affordable and should cost around Rs.4000.And the functioning time of the machine should be around 3 hours.The size of the machine should be feasible and easy enough to move.
 
 ### LIST OF FUNCTIONS:
 
@@ -93,7 +91,7 @@ It should be user-friendly and all the age groups can be entertained.It should b
 ### Problem definition version 1.3 :
 
 Design an innovative useless machine as an entertainment source and stress reliever in a company workplace.
-It should be user-friendly and can be entertained.It should be portable in nature.The machine must be affordable and should cost around 4000 Rs.And the functioning time of the machine should be around 3 hours.The size of the machine should be feasible and easy enough to move.The weight upto 10 gms should be balanced by the machine.It should have a notification system to notify when the objects falls off.The machine should be capable enough to do the same activities even on the uneven planes.
+It should be user-friendly and can be entertained.It should be portable in nature.It should be distractfull and interactive enough to steer themselves from regular stress at a desk job.The machine must be affordable and should cost around 4000 Rs.And the functioning time of the machine should be around 3 hours.The size of the machine should be feasible and easy enough to move.The weight upto 10 gms should be balanced by the machine.It should have a notification system to notify when the objects falls off.The machine should be capable enough to do the same activities even on the uneven planes.
 
 
 
