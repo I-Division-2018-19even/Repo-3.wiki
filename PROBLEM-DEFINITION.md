@@ -18,7 +18,7 @@ SR.NO.|QUESTION|ANSWER|CATEGORY
 2|What age group will be benefitted(user-friendly?)|User-friendly|Objective
 3|Should the machine be mobile or stationary?|Mobile|Objective
 4|How much can it cost up to?|About 4000 Rs|Constraint
-5|What should be the size of the machine?|2 Feet|Constraint
+5|What should be the size of the machine?|Max 1 Feet|Constraint
 5|What is the expected functioning time?|About 3 hours|Constraint
 6|What amount of weight can it balance?|About 10 gms|Function
 7|Should the machine notify when the object falls?|Yes|Function 
@@ -30,7 +30,7 @@ SR.NO.|QUESTION|ANSWER|CATEGORY
 SR.NO.|OBJECTIVE AND FROM THE LIT SURVEY|REQUIREMENTS
 -|-|-
 1|Based on the cost of the competing machines in the market|Cost of the machine should be between 3000 to 4000
-2|Based on the size of the available machines in the market|About 1 to 2 feet
+2|Based on the size of the available machines in the market|About 1 feet
 3|Based on the expected functioning time of the available machines in the market|2 to 3 hours
 4|Based on the balancing weight of the available machines in the market|8 to 10 grams 
 
