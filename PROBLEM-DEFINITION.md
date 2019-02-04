@@ -44,13 +44,12 @@ USER-FRIENDLY|0|****|1|1
 MOBILITY|0|0|****|0
 
 ### LIST OF OBJECTIVE:
-1.Stress reliever
 
-2.User friendly
+1.User friendly
 
-3.Mobile
+2.Mobile
 
-5.Entertainer
+3.Entertainer
 
 
 ### Problem definition version 1.1
