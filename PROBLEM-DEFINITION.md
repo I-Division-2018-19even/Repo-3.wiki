@@ -80,7 +80,7 @@ It should be user-friendly and all the age groups can be entertained.It should b
 
 ### LIST OF FUNCTIONS:
 
-1.Weight balance
+1.Auto balancing
 
 2.Notification
 
