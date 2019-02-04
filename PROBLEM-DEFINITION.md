@@ -73,11 +73,12 @@ It should be user-friendly and all the age groups can be entertained.It should b
 
 3.Feasible size
 
+4.Harmless
 
 ### Problem definition version 1.2:
 
 Design an auto balancing innovative machine which serves as an useless machine, entertainment source and a stress reliever in a company workplace.
-It should be user-friendly and all the age groups can be entertained.It should be portable in nature.It should be portable in nature.It should be distractfull and interactive enough to steer themselves from regular stress at a desk job.The machine must be affordable and should cost around Rs.4000.And the functioning time of the machine should be around 3 hours.The size of the machine should be feasible and easy enough to move.
+It should be user-friendly and all the age groups can be entertained.It should be portable in nature.It should be portable in nature.It should be distractfull and interactive enough to steer themselves from regular stress at a desk .The machine must be affordable and should cost around Rs.4000.And the functioning time of the machine should be around 3 hours.The size of the machine should be feasible and easy enough to move.It should be harmless.
 
 ### LIST OF FUNCTIONS:
 
@@ -87,11 +88,13 @@ It should be user-friendly and all the age groups can be entertained.It should b
 
 3.Uneven surface balancing
 
+4.Remote controlled
+
 
 ### Problem definition version 1.3 :
 
 Design an auto balancing innovative machine which serves as an useless machine, entertainment source and a stress reliever in a company workplace.
-It should be user-friendly and can be entertained.It should be portable in nature.It should be distractfull and interactive enough to steer themselves from regular stress at a desk job.The machine must be affordable and should cost around 4000 Rs.And the functioning time of the machine should be around 3 hours.The size of the machine should be feasible and easy enough to move.The weight upto 10 gms should be balanced by the machine.It should have a notification system to notify when the objects falls off.The machine should be capable enough to do the same activities even on the uneven planes.
+It should be user-friendly and can be entertained.It should be portable in nature.It should be distractfull and interactive enough to steer themselves from regular stress at a desk job.The machine must be affordable and should cost around 4000 Rs.And the functioning time of the machine should be around 3 hours.The size of the machine should be feasible and easy enough to move.The weight upto 10 gms should be balanced by the machine.It should have a notification system to notify when the objects falls off.The machine should be capable enough to do the same activities even on the uneven planes.It can be remote controlled. 
 
 
 
