@@ -1,4 +1,4 @@
-# Problem defination
+# Problem definition
 
 
 ### Case Study
@@ -14,15 +14,15 @@
 
 SR.NO.|QUESTION|ANSWER|CATEGORY
 -|-|-|-
-1|What should be the type of the machine?|Entertainer|Objective
-2|What age group will be benefitted(user-friendly?)|User-friendly|Objective
-3|Should the machine be mobile or stationary?|Mobile|Objective
-4|How much can it cost up to?|About 4000 Rs|Constraint
-5|What should be the size of the machine?|Max 1 Feet|Constraint
-5|What is the expected functioning time?|About 3 hours|Constraint
-6|What amount of weight can it balance?|About 10 gms|Function
-7|Should the machine notify when the object falls?|Yes|Function 
-8|Should it balance on the uneven surface?|Yes|Function
+ 1|What should be the type of the machine?|Entertainer|Objective
+ 2|What age group will be benefited (user-friendly?)|User-friendly|Objective
+ 3|Should the machine be mobile or stationary?|Mobile|Objective
+ 4|How much can it cost up to?|About 4000 Rs|Constraint
+ 5|What should be the size of the machine?|Max 1 Feet|Constraint
+ 5|What is the expected functioning time?|About 3 hours|Constraint
+ 6|What amount of weight can it balance?|About 10 gms|Function
+ 7|Should the machine notify when the object falls?|Yes|Function 
+ 8|Should it balance on the uneven surface?|Yes|Function
 
 
 ## Requirement table from survey:
@@ -42,7 +42,7 @@ OBJECTIVE|ENTERTAINER|USER-FRIENDLY|MOBILITY|STRESS RELIEF|SCORE
 ENTERTAINER|****|1|1|0|2
 USER-FRIENDLY|0|****|1|0|1
 MOBILITY|0|0|****|1|1
-STRESS RELIEF|1|1||0|2
+STRESS RELIEF|1|1|0|****|2
 
 ### LIST OF OBJECTIVE:
 
@@ -51,6 +51,8 @@ STRESS RELIEF|1|1||0|2
 2.Mobile
 
 3.Entertainer
+
+4.Stress relief
 
 
 ### Problem definition version 1.1
