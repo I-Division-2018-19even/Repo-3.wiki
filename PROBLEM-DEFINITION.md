@@ -15,7 +15,7 @@
 SR.NO.|QUESTION|ANSWER|CATEGORY
 -|-|-|-
  1|What should be the type of the machine?|Entertainer|Objective
- 2|What age group will be benefited ?|It should be suitable for the people of age above 22 years|Objective
+ 2|What age group will be benefited ?|Suitable for the people of age above 22 years|Objective
  3|Should the machine be mobile or stationary?|Mobile|Objective
  4|Should it be a stress reliever?|Yes|Objective
  5|How much can it cost up to?|About 4000 Rs|Constraint
