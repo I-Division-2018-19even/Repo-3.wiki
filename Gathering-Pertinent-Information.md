@@ -8,6 +8,10 @@ Internet, Online and technical blogs, YouTube videos.
 # USELESS MACHINE:
 A useless machine is a device which has a function but no direct purpose or devices which have no function or which malfunction are not considered to be "useless machines".
 
+The most well-known "useless machines" are those inspired by Marvin Minsky's design, in which the device's sole function is to switch itself off by operating its own "off" switch. More elaborate devices and novelty toys, having some obvious function or entertainment value, have been based on these simple "useless machines".
+
+[https://en.wikipedia.org/wiki/Main_Page](https://en.wikipedia.org/wiki/Main_Page)
+
 # EXISTING MACHINES:
 ### TYPE 1:  The ultimate useless machine
  ![Fig 1](https://cdn.instructables.com/F33/UAO2/ILY0RL2P/F33UAO2ILY0RL2P.LARGE.jpg)
