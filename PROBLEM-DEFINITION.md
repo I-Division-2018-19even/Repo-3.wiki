@@ -61,7 +61,7 @@ STRESS RELIEF|1|1|0|****|2
 ### Problem definition version 1.1
 
 
-Design an innovative useless machine as an entertainment source and stress reliever in a company workplace.
+Design an auto balancing innovative machine which serves as an useless machine, entertainment source and a stress reliever in a company workplace.
 It should be user-friendly and all the age groups can be entertained.It should be portable in nature.It should be distractfull and interactive enough to steer themselves from regular stress at a desk job.
 
 
@@ -76,7 +76,7 @@ It should be user-friendly and all the age groups can be entertained.It should b
 
 ### Problem definition version 1.2:
 
-Design an innovative useless machine as an entertainment source and stress reliever in a company workplace.
+Design an auto balancing innovative machine which serves as an useless machine, entertainment source and a stress reliever in a company workplace.
 It should be user-friendly and all the age groups can be entertained.It should be portable in nature.It should be portable in nature.It should be distractfull and interactive enough to steer themselves from regular stress at a desk job.The machine must be affordable and should cost around Rs.4000.And the functioning time of the machine should be around 3 hours.The size of the machine should be feasible and easy enough to move.
 
 ### LIST OF FUNCTIONS:
@@ -90,7 +90,7 @@ It should be user-friendly and all the age groups can be entertained.It should b
 
 ### Problem definition version 1.3 :
 
-Design an innovative useless machine as an entertainment source and stress reliever in a company workplace.
+Design an auto balancing innovative machine which serves as an useless machine, entertainment source and a stress reliever in a company workplace.
 It should be user-friendly and can be entertained.It should be portable in nature.It should be distractfull and interactive enough to steer themselves from regular stress at a desk job.The machine must be affordable and should cost around 4000 Rs.And the functioning time of the machine should be around 3 hours.The size of the machine should be feasible and easy enough to move.The weight upto 10 gms should be balanced by the machine.It should have a notification system to notify when the objects falls off.The machine should be capable enough to do the same activities even on the uneven planes.
 
 
