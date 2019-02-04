@@ -122,14 +122,17 @@ Everyone know what is a fidget spinner. A lot of you might have one. And this is
 6. ### Waiting machine:
 [https://www.youtube.com/watch?v=MiG13q79iQE](https://www.youtube.com/watch?v=MiG13q79iQE)
 
-7. ###[https://youtu.be/-9eaS3YhXa4](https://youtu.be/-9eaS3YhXa4)
+7. ### Unplugger machine:
+[https://youtu.be/-9eaS3YhXa4](https://youtu.be/-9eaS3YhXa4)
 
 8. ### Interactive LED coffee table:
 [https://www.youtube.com/watch?v=L3l-zJafOnc](https://www.youtube.com/watch?v=L3l-zJafOnc)
 
-9. [https://www.youtube.com/watch?v=3qnU8uD0utM&vl=en](https://www.youtube.com/watch?v=3qnU8uD0utM&vl=en)
+9. ### Paper hungry bot:
+ [https://www.youtube.com/watch?v=3qnU8uD0utM&vl=en](https://www.youtube.com/watch?v=3qnU8uD0utM&vl=en)
 
-10. [https://www.youtube.com/watch?v=BXnUckHbPqM](https://www.youtube.com/watch?v=BXnUckHbPqM)
+10. ### Optical illusion:
+[https://www.youtube.com/watch?v=BXnUckHbPqM](https://www.youtube.com/watch?v=BXnUckHbPqM)
 
 11. ### Useless coke can:
 [https://www.instructables.com/id/The-useless-alarmed-Coke-can/](https://www.instructables.com/id/The-useless-alarmed-Coke-can/)
