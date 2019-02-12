@@ -9,13 +9,14 @@
 
 
 
- 1. Controlling
+ 
+  1. Controlling
 
- 2.Balancing
+  2. Balancing
 
- 3.Notification
+  3. Notification
 
- 4.Platform
+  4. Platform
 
 # USER INTERACTION TABLE:
 
