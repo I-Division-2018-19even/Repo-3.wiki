@@ -1,4 +1,3 @@
-# concept design
 
 LIST OF FUNCTIONS:
  1. Controlling
@@ -8,6 +7,8 @@ LIST OF FUNCTIONS:
  3.Notification
 
  4.Platform
+
+![https://user-images.githubusercontent.com/46895639/52633455-731cc100-2eea-11e9-9c10-ac1057d88e6a.jpg](https://user-images.githubusercontent.com/46895639/52633455-731cc100-2eea-11e9-9c10-ac1057d88e6a.jpg)# concept design
 
 
 
