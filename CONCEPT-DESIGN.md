@@ -1,3 +1,5 @@
+# BLACK BOX:
+![https://user-images.githubusercontent.com/46895639/52634066-33ef6f80-2eec-11e9-9940-dd9783b79217.jpg](https://user-images.githubusercontent.com/46895639/52634066-33ef6f80-2eec-11e9-9940-dd9783b79217.jpg)
 
 LIST OF FUNCTIONS:
 
