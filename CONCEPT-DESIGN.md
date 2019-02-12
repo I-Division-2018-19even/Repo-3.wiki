@@ -22,8 +22,7 @@
 ![https://user-images.githubusercontent.com/46895639/52633455-731cc100-2eea-11e9-9c10-ac1057d88e6a.jpg](https://user-images.githubusercontent.com/46895639/52633455-731cc100-2eea-11e9-9c10-ac1057d88e6a.jpg)# concept design
 
 # MORPHOLOGICAL CHART
-
-![https://user-images.githubusercontent.com/46895639/52635664-7c109100-2ef0-11e9-9db1-ae9d1d3830dd.jpg](https://user-images.githubusercontent.com/46895639/52635664-7c109100-2ef0-11e9-9db1-ae9d1d3830dd.jpg)![https://user-images.githubusercontent.com/46895639/52636023-74052100-2ef1-11e9-862d-ba180578f5e7.jpg](https://user-images.githubusercontent.com/46895639/52636023-74052100-2ef1-11e9-862d-ba180578f5e7.jpg)
+![https://user-images.githubusercontent.com/46895639/52636130-c2b2bb00-2ef1-11e9-98c2-071eacc27514.jpg](https://user-images.githubusercontent.com/46895639/52636130-c2b2bb00-2ef1-11e9-98c2-071eacc27514.jpg)![https://user-images.githubusercontent.com/46895639/52636023-74052100-2ef1-11e9-862d-ba180578f5e7.jpg](https://user-images.githubusercontent.com/46895639/52636023-74052100-2ef1-11e9-862d-ba180578f5e7.jpg)
 
 
 
