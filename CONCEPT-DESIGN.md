@@ -23,7 +23,7 @@
 
 # MORPHOLOGICAL CHART
 
-![https://user-images.githubusercontent.com/46895639/52635664-7c109100-2ef0-11e9-9db1-ae9d1d3830dd.jpg](https://user-images.githubusercontent.com/46895639/52635664-7c109100-2ef0-11e9-9db1-ae9d1d3830dd.jpg)
+![https://user-images.githubusercontent.com/46895639/52635664-7c109100-2ef0-11e9-9db1-ae9d1d3830dd.jpg](https://user-images.githubusercontent.com/46895639/52635664-7c109100-2ef0-11e9-9db1-ae9d1d3830dd.jpg)![https://user-images.githubusercontent.com/46895639/52636023-74052100-2ef1-11e9-862d-ba180578f5e7.jpg](https://user-images.githubusercontent.com/46895639/52636023-74052100-2ef1-11e9-862d-ba180578f5e7.jpg)
 
 
 
