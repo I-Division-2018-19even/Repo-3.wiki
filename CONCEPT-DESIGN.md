@@ -1,6 +1,10 @@
 # BLACK BOX:
 ![https://user-images.githubusercontent.com/46895639/52634066-33ef6f80-2eec-11e9-9940-dd9783b79217.jpg](https://user-images.githubusercontent.com/46895639/52634066-33ef6f80-2eec-11e9-9940-dd9783b79217.jpg)
 
+# GLASS BOX:
+
+![https://user-images.githubusercontent.com/46895639/52634567-8c733c80-2eed-11e9-9dee-e2ad348be1de.jpg](https://user-images.githubusercontent.com/46895639/52634567-8c733c80-2eed-11e9-9dee-e2ad348be1de.jpg)
+
 ##  LIST OF FUNCTIONS:
 
 
