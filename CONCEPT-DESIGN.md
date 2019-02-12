@@ -28,8 +28,8 @@
 
 ![https://user-images.githubusercontent.com/46895639/52636429-8f246080-2ef2-11e9-83d5-c92ad4f4f636.jpg](https://user-images.githubusercontent.com/46895639/52636429-8f246080-2ef2-11e9-83d5-c92ad4f4f636.jpg)
 
-It works on image processing technology.
-It works on hinged stand.
+## It works on image processing technology.
+## It works on hinged stand.
 
 
 
