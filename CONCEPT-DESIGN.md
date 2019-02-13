@@ -25,9 +25,7 @@ Design an auto balancing innovative machine which serves as an useless machine, 
 # USER INTERACTION TABLE:
 
 User interaction|System behaviour
-
 -|-
-
 1.Switch on the system|Machine turns on/off
 **|Remote activates,connects to the machine
 2.User input through remote|Signal is sent through remote
