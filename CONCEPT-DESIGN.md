@@ -68,6 +68,7 @@ NOTIFICATION|
 ## It works on image processing technology.
 ## It is supported on hinged stand.
 
+![https://user-images.githubusercontent.com/46895639/52688771-c9870f80-2f7d-11e9-834f-4ba7857ef02e.jpg](https://user-images.githubusercontent.com/46895639/52688771-c9870f80-2f7d-11e9-834f-4ba7857ef02e.jpg)
 
 
 
