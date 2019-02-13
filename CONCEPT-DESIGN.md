@@ -36,7 +36,7 @@ CONTROLLING
  
 
 # 2
-## User interaction | ## System behaviour
+## User interaction | System behaviour
 -|-
 BALANCING
 1.Tries to balance the ball|machine recieves the signal 
@@ -44,7 +44,7 @@ BALANCING
 
 
 # 3
-## User interaction| ## System behaviour
+## User interaction| System behaviour
 -|-
 NOTIFICATION
 1.Improper control of the user|System detects it 
