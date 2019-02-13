@@ -20,7 +20,10 @@ Design an auto balancing innovative machine which serves as an useless machine, 
 
   3. Notification
 
- 
+ # FUNCTION TREE:
+
+![https://user-images.githubusercontent.com/46895639/52686569-5af18400-2f74-11e9-9d6c-5fef790d30a8.jpg](https://user-images.githubusercontent.com/46895639/52686569-5af18400-2f74-11e9-9d6c-5fef790d30a8.jpg)
+
 
 # USER INTERACTION TABLE:
 
