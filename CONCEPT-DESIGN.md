@@ -29,14 +29,21 @@ User interaction|System behaviour
 CONTROLLING
 1.Switch on the system|Machine turns on
 **|Remote activates,connects to the machine
-
 2.User input through device|Signal is recived by system
 **|Respective moment of the plate occurs
-3.tries to balance the ball|machine recieves the signal 
+ 
+User interaction|System behaviour
+-|-
+BALANCING
+1.Tries to balance the ball|machine recieves the signal 
 **|works according to the signals.
-4.Improper control of the user|System detects it 
+
+User interaction|System behaviour
+-|-
+NOTIFICATION
+1.Improper control of the user|System detects it 
 **|sends the notification
-5.switch of the system|Machine turns off
+2.switch of the system|Machine turns off
 
 
 
