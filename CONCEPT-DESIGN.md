@@ -45,11 +45,6 @@ User interaction|System behaviour
 
 
 
-![https://user-images.githubusercontent.com/46895639/52636721-69e42200-2ef3-11e9-846e-0190b83188bb.jpg](https://user-images.githubusercontent.com/46895639/52636721-69e42200-2ef3-11e9-846e-0190b83188bb.jpg)
-
-## It can move and balance at the same time.
-## It can be controlled through joystick.
-
 
 
 
