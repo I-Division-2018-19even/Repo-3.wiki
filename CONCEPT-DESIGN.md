@@ -26,8 +26,10 @@ Design an auto balancing innovative machine which serves as an useless machine, 
 
 User interaction|System behaviour
 -|-
+CONTROLLING
 1.Switch on the system|Machine turns on
 **|Remote activates,connects to the machine
+
 2.User input through device|Signal is recived by system
 **|Respective moment of the plate occurs
 3.tries to balance the ball|machine recieves the signal 
