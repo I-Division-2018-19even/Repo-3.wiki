@@ -20,7 +20,7 @@ Design an auto balancing innovative machine which serves as an useless machine, 
 
   3. Notification
 
-  4. Platform
+ 
 
 # USER INTERACTION TABLE:
 
