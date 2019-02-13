@@ -1,4 +1,4 @@
-# PROBLEM DEFINATION :
+# PROBLEM DEFINITION :
 
 Design an auto balancing innovative machine which serves as an useless machine, entertainment source and a stress reliever in a company workplace. It should be user-friendly and can be entertained.It should be portable in nature.It should be distracting and interactive enough to steer themselves from regular stress at a desk job.The machine must be affordable and should cost around Rs.4000. And the functioning time of the machine should be around 3 hours.It should be portable.The weight upto 10 gms should be balanced by the machine.It should have a notification system to notify when the objects falls off.The machine should be capable enough to do the same activities even on different platforms.It can be remote controlled.
 
@@ -64,9 +64,6 @@ NOTIFICATION|
 # CONCEPT DESIGN
 
 
-![![https://user-images.githubusercontent.com/46895639/52636429-8f246080-2ef2-11e9-83d5-c92ad4f4f636.jpg](https://user-images.githubusercontent.com/46895639/52636429-8f246080-2ef2-11e9-83d5-c92ad4f4f636.jpg)](![https://user-images.githubusercontent.com/46895639/52636429-8f246080-2ef2-11e9-83d5-c92ad4f4f636.jpg](https://user-images.githubusercontent.com/46895639/52636429-8f246080-2ef2-11e9-83d5-c92ad4f4f636.jpg))
-## It works on image processing technology.
-## It is supported on hinged stand.
 
 ![https://user-images.githubusercontent.com/46895639/52688771-c9870f80-2f7d-11e9-834f-4ba7857ef02e.jpg](https://user-images.githubusercontent.com/46895639/52688771-c9870f80-2f7d-11e9-834f-4ba7857ef02e.jpg)
 
