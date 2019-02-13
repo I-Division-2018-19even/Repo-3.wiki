@@ -24,6 +24,15 @@ Design an auto balancing innovative machine which serves as an useless machine, 
 
 # USER INTERACTION TABLE:
 
+User interaction|System behaviour
+-|-|
+
+1.Switch on the system|Machine turns on/off
+**|Remote activates,connects to the machine
+2.User input through remote|Signal is sent through remote
+**|Respective moment of the plate occurs
+3.Improper control of the user|System detects it,sends the notification
+
 ![https://user-images.githubusercontent.com/46895639/52633455-731cc100-2eea-11e9-9c10-ac1057d88e6a.jpg](https://user-images.githubusercontent.com/46895639/52633455-731cc100-2eea-11e9-9c10-ac1057d88e6a.jpg)# concept design
 
 # MORPHOLOGICAL CHART
