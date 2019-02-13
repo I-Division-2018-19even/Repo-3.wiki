@@ -24,6 +24,8 @@ Design an auto balancing innovative machine which serves as an useless machine, 
 
 # USER INTERACTION TABLE:
 
+# 1
+
 User interaction|System behaviour
 -|-
 CONTROLLING
@@ -32,12 +34,16 @@ CONTROLLING
 2.User input through device|Signal is recived by system
 **|Respective moment of the plate occurs
  
+
+# 2
 User interaction|System behaviour
 -|-
 BALANCING
 1.Tries to balance the ball|machine recieves the signal 
 **|works according to the signals.
 
+
+# 3
 User interaction|System behaviour
 -|-
 NOTIFICATION
