@@ -1,4 +1,4 @@
-# NEED STATEMENT:
+# PROBLEM DEFINATION :
 
 Design an auto balancing innovative machine which serves as an useless machine, entertainment source and a stress reliever in a company workplace. It should be user-friendly and can be entertained.It should be portable in nature.It should be distracting and interactive enough to steer themselves from regular stress at a desk job.The machine must be affordable and should cost around Rs.4000. And the functioning time of the machine should be around 3 hours.It should be portable.The weight upto 10 gms should be balanced by the machine.It should have a notification system to notify when the objects falls off.The machine should be capable enough to do the same activities even on different platforms.It can be remote controlled.
 
