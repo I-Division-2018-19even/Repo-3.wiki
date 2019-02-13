@@ -44,7 +44,7 @@ CONTROLLING|
  User interaction | System behaviour
 -|-
 BALANCING|
-1.Tries to balance the ball|machine recieves the signal 
+1.Tries to balance the ball by sending signals|machine recieves the signal 
 **|works according to the signals.
 
 
