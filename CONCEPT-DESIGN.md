@@ -26,7 +26,7 @@ Design an auto balancing innovative machine which serves as an useless machine, 
 
 # 1
 
-## User interaction| ## System behaviour
+## User interaction|  System behaviour
 -|-
 CONTROLLING
 1.Switch on the system|Machine turns on
