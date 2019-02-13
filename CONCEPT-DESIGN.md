@@ -4,6 +4,8 @@ Design an auto balancing innovative machine which serves as an useless machine, 
 
 # BLACK BOX:
 
+![https://user-images.githubusercontent.com/46895639/52688498-bf184600-2f7c-11e9-9736-711df7cdc99b.jpg](https://user-images.githubusercontent.com/46895639/52688498-bf184600-2f7c-11e9-9736-711df7cdc99b.jpg)
+
 
 # GLASS BOX:
 
