@@ -9,8 +9,7 @@ Design an auto balancing innovative machine which serves as an useless machine, 
 
 # GLASS BOX:
 
-
-![![https://user-images.githubusercontent.com/46895639/52688621-3352e980-2f7d-11e9-8096-69f41d42d304.jpg](https://user-images.githubusercontent.com/46895639/52688621-3352e980-2f7d-11e9-8096-69f41d42d304.jpg)](![https://user-images.githubusercontent.com/46895639/52688621-3352e980-2f7d-11e9-8096-69f41d42d304.jpg](https://user-images.githubusercontent.com/46895639/52688621-3352e980-2f7d-11e9-8096-69f41d42d304.jpg))
+![https://user-images.githubusercontent.com/46895639/52688621-3352e980-2f7d-11e9-8096-69f41d42d304.jpg](https://user-images.githubusercontent.com/46895639/52688621-3352e980-2f7d-11e9-8096-69f41d42d304.jpg)
 
 ##  LIST OF FUNCTIONS:
 
