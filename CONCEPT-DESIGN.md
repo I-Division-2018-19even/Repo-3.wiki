@@ -26,9 +26,9 @@ Design an auto balancing innovative machine which serves as an useless machine, 
 
 # 1
 
-## User interaction|  System behaviour
+ User interaction|  System behaviour
 -|-
-CONTROLLING
+CONTROLLING|
 1.Switch on the system|Machine turns on
 **|Remote activates,connects to the machine
 2.User input through device|Signal is recived by system
@@ -36,17 +36,17 @@ CONTROLLING
  
 
 # 2
-## User interaction | System behaviour
+ User interaction | System behaviour
 -|-
-BALANCING
+BALANCING|
 1.Tries to balance the ball|machine recieves the signal 
 **|works according to the signals.
 
 
 # 3
-## User interaction| System behaviour
+User interaction| System behaviour
 -|-
-NOTIFICATION
+NOTIFICATION|
 1.Improper control of the user|System detects it 
 **|sends the notification
 2.switch of the system|Machine turns off
