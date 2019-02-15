@@ -1,1 +1,25 @@
-# Weight assigned to prioritized object # 
+# Weight assigned to prioritized objectives 
+|Objectives|Weightage|
+|----------|---------|
+|Stress Relief|9|
+|Entertainer|8|
+|User-friendly|6|
+|Portable|5|
+|Cost|4|
+|Aesthetically Pleasing|3|
+
+## PUGH Chart
+|Objective|Weightage|Design Idea 1| Design Idea 2|Design Idea 3|Design Idea 4|
+|---|----|----|-----|-----|-----|
+|Stress Relief|9|++|Datum|-|++|
+|Entertainer|8|0|Datum|0|0|
+|User-friendly|6|0|Datum|-|++|  
+|Portable|5|++|Datum|--|+|
+|Cost|4|--|Datum|-|0|
+|Aesthetically Pleasing|3|0|Datum|--|-|
+
+## Justifications 
+|Design Idea No|Objective|Score Given|Justification|
+|-|-|-|-|
+|1|Stress Relief|0|
+|2|Entertainer|10|
