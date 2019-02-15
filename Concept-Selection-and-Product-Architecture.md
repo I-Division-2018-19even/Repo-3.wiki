@@ -22,4 +22,4 @@
 |Design Idea No|Objective|Score Given|Justification|
 |-|-|-|-|
 |1|Stress Relief|0|
-|2|Entertainer|10|
+||Entertainer|10|
