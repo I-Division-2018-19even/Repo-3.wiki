@@ -28,9 +28,30 @@
 
 
 
-##Selected design
+## Selected design
 
 
 
 
 ## Identified list of subsystem
+
+## system interaction details table
+### subsystem 1
+|**|movement|user input system|
+|--|--|---
+energy interaction|
+Data interaction|
+Material interaction|
+Special interaction|
+
+Explanation:user input system to movement system only data transfer takes place,when the joystick commands to do it.
+
+### Subsystem 2
+**|user input system|notification|
+|-----|----|-----
+Energy Interaction|
+Data Interaction|
+Material Interaction|
+Spatial Interaction|
+
+ 
