@@ -35,6 +35,12 @@
 
 ## Identified list of subsystem
 
+Sl.No.|subsystem name|
+|----|----|
+1|User input system
+2.|Movement of the motors and linkage system|
+3.|Notification system
+
 ## system interaction details table
 ### subsystem 1
 |**|movement|user input system|
@@ -54,4 +60,15 @@ Data Interaction|
 Material Interaction|
 Spatial Interaction|
 
- 
+Explaination:
+
+### Subsystem 3
+
+**|Movement|Notification|
+|----|-----
+Energy Interaction|
+Data Interaction|
+Material Interaction|
+Spatial Interaction|
+
+Explanation: 
