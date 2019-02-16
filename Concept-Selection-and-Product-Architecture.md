@@ -1,4 +1,4 @@
-# Weight assigned to prioritized objectives 
+## Weight assigned to prioritized objectives 
 |Objectives|Weightage|
 |----------|---------|
 |Stress Relief|9|
@@ -65,7 +65,7 @@ Explaination:
 ### Subsystem 3
 
 **|Movement|Notification|
-|----|-----
+|----|-----|----
 Energy Interaction|
 Data Interaction|
 Material Interaction|
