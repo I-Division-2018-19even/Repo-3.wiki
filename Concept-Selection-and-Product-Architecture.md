@@ -23,6 +23,24 @@
 |-|-|-|-|
 |1|Stress Relief|0|
 ||Entertainer|10|
+||User Friendly|
+||Cost|
+||Aesthetically Pleasing|
+|2.|stress Relief|
+||Entertainer|
+||User Friendly|
+||Cost|
+||Aesthetically Pleasing|
+|3.|stress Relief|
+||Entertainer|
+||User Friendly|
+||Cost|
+||Aesthetically Pleasing|
+|4.|stress Relief|
+||Entertainer|
+||User Friendly|
+||Cost|
+||Aesthetically Pleasing|
 
 
 
