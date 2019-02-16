@@ -23,3 +23,14 @@
 |-|-|-|-|
 |1|Stress Relief|0|
 ||Entertainer|10|
+
+
+
+
+
+##Selected design
+
+
+
+
+## Identified list of subsystem
