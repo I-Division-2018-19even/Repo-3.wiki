@@ -51,6 +51,7 @@
 
 
 ## Selected design
+![](https://user-images.githubusercontent.com/46895639/52915756-d4cf9780-32fd-11e9-915a-e4d7d5c65142.jpg)
 
 
 
