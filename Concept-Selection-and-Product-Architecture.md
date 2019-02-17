@@ -73,7 +73,7 @@ Data interaction|YES|YES
 Material interaction|NO|NO
 Special interaction|NO|NO
 
-Explanation:User input system to movement system only data transfer takes place,when the joystick commands to do it.
+### Explanation:User input system to movement system only data transfer takes place,when the joystick commands to do it.
 
 ### Subsystem 2
 **|user input system|notification|
@@ -83,7 +83,7 @@ Data Interaction|YES|YES
 Material Interaction|NO|NO
 Spatial Interaction|NO|YES
 
-Explanation:User input system sends the data to the notification system. Even the two systems are spatially connected.
+### Explanation:User input system sends the data to the notification system. Even the two systems are spatially connected.
 
 ### Subsystem 3
 
@@ -94,7 +94,7 @@ Data Interaction|YES|YES
 Material Interaction|NO|NO
 Spatial Interaction|NO|YES
 
-Explanation: 
+### Explanation: The movement system and the notification system involve the data interaction.Even they are connected spatially as to notify when control is lost.
 
 ## COMPONENT HIERARCHY:
 
