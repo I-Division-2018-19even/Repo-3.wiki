@@ -1,3 +1,7 @@
+## GLASS BOX:
+![](https://user-images.githubusercontent.com/46895639/52915720-62f74e00-32fd-11e9-9082-1a6d50498a72.jpg)
+
+
 ## Weight assigned to prioritized objectives 
 |Objectives|Weightage|
 |----------|---------|
