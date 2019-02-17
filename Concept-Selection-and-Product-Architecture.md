@@ -68,7 +68,7 @@ Sl.No.|subsystem name|
 ### subsystem 1
 |**|Movement and linkage system |user input system|
 |--|--|---
-energy interaction|NO|NO
+Energy interaction|NO|NO
 Data interaction|YES|YES
 Material interaction|NO|NO
 Special interaction|NO|NO
