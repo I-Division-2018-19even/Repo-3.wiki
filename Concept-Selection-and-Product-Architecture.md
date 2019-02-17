@@ -12,7 +12,6 @@
 |Objective|Weightage|Design Idea 1| Design Idea 2|Design Idea 3|Design Idea 4|
 |---|----|----|-----|-----|-----|
 |Stress Relief|9|++|Datum|-|++|
-|Entertainer|8|0|Datum|0|0|
 |User-friendly|6|0|Datum|-|++|  
 |Portable|5|++|Datum|--|+|
 |Cost|4|--|Datum|-|0|
@@ -22,26 +21,26 @@
 ## Justifications 
 |Design Idea No|Objective|Score Given|Justification|
 |-|-|-|-|
-|1|Stress Relief|0|
-||Entertainer|10|
-||User Friendly|
-||Cost|
-||Aesthetically Pleasing|
-|2.|stress Relief|
-||Entertainer|
-||User Friendly|
-||Cost|
-||Aesthetically Pleasing|
-|3.|stress Relief|
-||Entertainer|
-||User Friendly|
-||Cost|
-||Aesthetically Pleasing|
-|4.|stress Relief|
-||Entertainer|
-||User Friendly|
-||Cost|
-||Aesthetically Pleasing|
+|1|Stress Relief|-18|
+||User Friendly|0|
+||Cost|-8|
+||Portable|10|
+||Aesthetically Pleasing|0|
+|2.|Stress Relief|Datum|
+||User Friendly|Datum|
+||Cost|Datum|
+||Portable|Datum|
+||Aesthetically Pleasing|Datum|
+|3.|Stress Relief|-9|
+||User Friendly|-6|
+||Cost|-4|
+||Portable|-10|
+||Aesthetically Pleasing|-6|
+|4.|stress Relief|18|
+||User Friendly|12|
+||Cost|0|
+||Portable|5|
+||Aesthetically Pleasing|-3|
 
 
 
