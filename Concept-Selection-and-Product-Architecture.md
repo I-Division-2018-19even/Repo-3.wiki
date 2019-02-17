@@ -63,30 +63,30 @@ Sl.No.|subsystem name|
 ### subsystem 1
 |**|movement|user input system|
 |--|--|---
-energy interaction|
-Data interaction|
-Material interaction|
-Special interaction|
+energy interaction|NO|NO
+Data interaction|YES|YES
+Material interaction|NO|NO
+Special interaction|NO|NO
 
 Explanation:user input system to movement system only data transfer takes place,when the joystick commands to do it.
 
 ### Subsystem 2
 **|user input system|notification|
 |-----|----|-----
-Energy Interaction|
-Data Interaction|
-Material Interaction|
-Spatial Interaction|
+Energy Interaction|NO|NO
+Data Interaction|YES|YES
+Material Interaction|NO|NO
+Spatial Interaction|NO|YES
 
-Explaination:
+Explanation:
 
 ### Subsystem 3
 
 **|Movement|Notification|
 |----|-----|----
-Energy Interaction|
-Data Interaction|
-Material Interaction|
-Spatial Interaction|
+Energy Interaction|NO|NO
+Data Interaction|YES|YES
+Material Interaction|NO|NO
+Spatial Interaction|NO|YES
 
 Explanation: 
