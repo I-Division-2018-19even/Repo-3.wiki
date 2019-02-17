@@ -36,14 +36,14 @@
 ||Portable|Datum|
 ||Aesthetically Pleasing|Datum|
 |3.|Stress Relief|-9|
-||User Friendly|-6|
+||User Friendly|-6|It seems complicated at the first sight and even it is wired.
 ||Cost|-4|
-||Portable|-10|
+||Portable|-10|Usage of wood makes it heavy and even the components are heavy.
 ||Aesthetically Pleasing|-6|
 |4.|stress Relief|18|
-||User Friendly|12|
+||User Friendly|12|Wireless and has more degrees of freedom.
 ||Cost|0|
-||Portable|5|
+||Portable|5|Use of plastic and other light weight components.
 ||Aesthetically Pleasing|-3|
 
 
