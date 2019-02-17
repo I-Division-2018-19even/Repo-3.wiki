@@ -17,6 +17,7 @@
 |Portable|5|++|Datum|--|+|
 |Cost|4|--|Datum|-|0|
 |Aesthetically Pleasing|3|0|Datum|--|-|
+|Score|-|-16|Datum|-31|32|
 
 ## Justifications 
 |Design Idea No|Objective|Score Given|Justification|
