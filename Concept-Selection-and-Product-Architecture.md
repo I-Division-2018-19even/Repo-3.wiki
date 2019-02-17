@@ -27,8 +27,8 @@
 |-|-|-|-|
 |1|Stress Relief|-18|
 ||User Friendly|0|
-||Cost|-8|
-||Portable|10|
+||Cost|-8|Usage of the ball joints and complex components exceeds the cost constrain. 
+||Portable|10|Components are light weight and  no heavy support and plate.
 ||Aesthetically Pleasing|0|
 |2.|Stress Relief|Datum|
 ||User Friendly|Datum|
