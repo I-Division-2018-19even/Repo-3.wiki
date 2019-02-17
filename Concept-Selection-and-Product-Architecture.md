@@ -61,12 +61,12 @@
 Sl.No.|subsystem name|
 |----|----|
 1|User input system
-2.|Movement of the motors and linkage system|
+2.|Movement and linkage system|
 3.|Notification system
 
 ## system interaction details table
 ### subsystem 1
-|**|movement|user input system|
+|**|Movement and linkage system |user input system|
 |--|--|---
 energy interaction|NO|NO
 Data interaction|YES|YES
@@ -87,7 +87,7 @@ Explanation:
 
 ### Subsystem 3
 
-**|Movement|Notification|
+**|Movement and linkage system |Notification|
 |----|-----|----
 Energy Interaction|NO|NO
 Data Interaction|YES|YES
@@ -95,3 +95,13 @@ Material Interaction|NO|NO
 Spatial Interaction|NO|YES
 
 Explanation: 
+
+## COMPONENT HIERARCHY:
+
+Subsystems|Components
+-|-|
+User input system|Mobile app,Joystick
+Movement and linkage system|Servo motors,Support links,clip mechanism
+Notification|Buzzer,LED
+         
+
