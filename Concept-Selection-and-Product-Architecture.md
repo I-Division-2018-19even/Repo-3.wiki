@@ -1,4 +1,4 @@
-## Clustering of subsystems:
+# Clustering of subsystems:
 
 ![](https://user-images.githubusercontent.com/46895639/52936772-3b4ac900-3383-11e9-8180-fbeaea8c699e.png)
 
