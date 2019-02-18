@@ -65,7 +65,7 @@ Sl.No.|subsystem name|
 3.|Notification system
 
 ## system interaction details table
-### subsystem 1
+### Notification system:
 |**|Movement and linkage system |user input system|
 |--|--|---
 Energy interaction|NO|NO
@@ -75,7 +75,7 @@ Special interaction|NO|NO
 
 ### Explanation:User input system to movement system only data transfer takes place,when the joystick commands to do it.
 
-### Subsystem 2
+### Movement and linkage mechanism:
 **|user input system|notification|
 |-----|----|-----
 Energy Interaction|NO|NO
@@ -85,7 +85,7 @@ Spatial Interaction|NO|YES
 
 ### Explanation:User input system sends the data to the notification system. Even the two systems are spatially connected.
 
-### Subsystem 3
+### User input system:
 
 **|Movement and linkage system |Notification|
 |----|-----|----
