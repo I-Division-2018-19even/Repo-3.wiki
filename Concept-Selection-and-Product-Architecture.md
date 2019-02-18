@@ -68,7 +68,7 @@ Sl.No.|subsystem name|
 ### Notification system:
 |**|Movement and linkage system |user input system|
 |--|--|---
-Energy interaction|NO|NO
+Energy interaction|YES|NO
 Data interaction|YES|YES
 Material interaction|NO|NO
 Special interaction|NO|NO
@@ -78,7 +78,7 @@ Special interaction|NO|NO
 ### Movement and linkage mechanism:
 **|user input system|notification|
 |-----|----|-----
-Energy Interaction|NO|NO
+Energy Interaction|NO|YES
 Data Interaction|YES|YES
 Material Interaction|NO|NO
 Spatial Interaction|NO|YES
