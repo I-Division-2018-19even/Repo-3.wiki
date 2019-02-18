@@ -20,7 +20,9 @@
 |Portable|5|++|Datum|--|+|
 |Cost|4|--|Datum|-|0|
 |Aesthetically Pleasing|3|0|Datum|--|+|
-|Score|-|2|Datum|-26|20|
+|+Score|-|10|Datum|0|12
+|-score|-|-8|Datum|-26|0
+|Total|-|2|Datum|-26|20|
 
 ## Justifications 
 |Design Idea No|Objective|Score Given|Justification|
