@@ -15,17 +15,17 @@
 ## PUGH Chart
 |Objective|Weightage|Design Idea 1| Design Idea 2|Design Idea 3|Design Idea 4|
 |---|----|----|-----|-----|-----|
-|Stress Relief|9|++|Datum|-|++|
+|Stress Relief|9|0|Datum|0|0|
 |User-friendly|6|0|Datum|-|++|  
 |Portable|5|++|Datum|--|+|
 |Cost|4|--|Datum|-|0|
 |Aesthetically Pleasing|3|0|Datum|--|-|
-|Score|-|-16|Datum|-31|32|
+|Score|-|2|Datum|-26|14|
 
 ## Justifications 
 |Design Idea No|Objective|Score Given|Justification|
 |-|-|-|-|
-|1|Stress Relief|-18|
+|1|Stress Relief|0|
 ||User Friendly|0|
 ||Cost|-8|Usage of the ball joints and complex components exceeds the cost constrain. 
 ||Portable|10|Components are light weight and  no heavy support and plate.
@@ -35,12 +35,12 @@
 ||Cost|Datum|
 ||Portable|Datum|
 ||Aesthetically Pleasing|Datum|
-|3.|Stress Relief|-9|
+|3.|Stress Relief|0|
 ||User Friendly|-6|It seems complicated at the first sight and even it is wired.
 ||Cost|-4|
 ||Portable|-10|Usage of wood makes it heavy and even the components are heavy.
 ||Aesthetically Pleasing|-6|
-|4.|stress Relief|18|
+|4.|stress Relief|0|
 ||User Friendly|12|Wireless and has more degrees of freedom.
 ||Cost|0|
 ||Portable|5|Use of plastic and other light weight components.
