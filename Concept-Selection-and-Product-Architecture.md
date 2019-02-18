@@ -20,7 +20,7 @@
 |Portable|5|++|Datum|--|+|
 |Cost|4|--|Datum|-|0|
 |Aesthetically Pleasing|3|0|Datum|--|+|
-|Score|-|2|Datum|-26|1|
+|Score|-|2|Datum|-26|20|
 
 ## Justifications 
 |Design Idea No|Objective|Score Given|Justification|
@@ -44,7 +44,7 @@
 ||User Friendly|12|Wireless and has more degrees of freedom.
 ||Cost|0|
 ||Portable|5|Use of plastic and other light weight components.
-||Aesthetically Pleasing|-3| 
+||Aesthetically Pleasing|3| 
 
 
 
