@@ -1,6 +1,6 @@
-## GLASS BOX:
-![](https://user-images.githubusercontent.com/46895639/52915720-62f74e00-32fd-11e9-9082-1a6d50498a72.jpg)
+## Clustering of subsystems:
 
+![](https://user-images.githubusercontent.com/46895639/52936772-3b4ac900-3383-11e9-8180-fbeaea8c699e.png)
 
 ## Weight assigned to prioritized objectives 
 |Objectives|Weightage|
