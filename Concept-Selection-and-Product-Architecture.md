@@ -44,7 +44,7 @@
 ||User Friendly|12|Wireless and has more degrees of freedom.
 ||Cost|0|
 ||Portable|5|Use of plastic and other light weight components.
-||Aesthetically Pleasing|3| 
+||Aesthetically Pleasing|3| The usage of glass top and minimal visibility of the mechanism makes it look pleasing at first sight.
 
 
 
