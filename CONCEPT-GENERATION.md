@@ -1,6 +1,8 @@
 ## FLOW CHART:
 ![](https://user-images.githubusercontent.com/46895639/54087733-088d6280-437c-11e9-8624-c411d0df4aaa.jpg)
 
+![](https://user-images.githubusercontent.com/46895639/54087737-12af6100-437c-11e9-8314-909d82d0ae37.jpg)
+
 
 
 
