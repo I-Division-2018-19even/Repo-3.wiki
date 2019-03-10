@@ -18,7 +18,7 @@ Sl.no|Part Name|Material with which the part is made up of|Description about par
 4|Bluetooth Module|-|-|1
 5|connecting rods|-|150mm*8mm|6|
 6|Servo arms with multiple holes for adjustability|-|-|6|
-7|Balancing top plate|acrylic sheet|(160mm*70mm) (10mm height)|-|Laser cutting|
+7|Balancing top plate|Acrylic sheet|(160mm*70mm) (10mm height)|-|Laser cutting|
 8|Triangular Base|acrylic sheet|310mm*10mm(equilateral triangle)|-|laser cutting|
 9|Hexagonal component base|Acrylic sheet|200mm*55mm*10mm(hexagon)|-|laser cutting|
 
