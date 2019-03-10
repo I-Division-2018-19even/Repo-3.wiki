@@ -22,3 +22,6 @@ sl.no|Part Name|Material with which the part is made up of|Description about par
 8|Balancing top plate|acrylic sheet|(160mm*70mm) (10mm height)|-|Lazer cutting|
 9|Triangular Base|acrylic sheet|310mm*10mm(eqilateral triange)|-|lazer cutting|
 10|hexagonal component base|Acrylic sheet|200mm*55mm*10mm(hexagon)|-|lazer cutting|
+
+## CIRCUIT DIAGRAM:
+![](https://user-images.githubusercontent.com/46895639/54087786-ba2c9380-437c-11e9-9f02-2b34f7919fd4.jpeg)
