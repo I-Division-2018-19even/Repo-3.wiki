@@ -11,4 +11,11 @@ Sl.no|Part Name|Material with which the part is made up of|Description about par
 8|Triangular Base|acrylic sheet|310mm*10mm(equilateral triangle)|-|laser cutting|
 9|Hexagonal component base|Acrylic sheet|200mm*55mm*10mm(hexagon)|-|laser cutting|
 
+## FLOW CHART
+
+
+## FABRICATION PROCESS
+
+
+## CIRCUIT DIAGRAM
 
