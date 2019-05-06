@@ -21,7 +21,7 @@ Sl.no|Part Name|Material with which the part is made up of|Description about par
 ## CIRCUIT DIAGRAM
 
 ## IMAGES
-![IMG-20190428-WA0002](https://user-images.githubusercontent.com/46895639/56883616-d7303980-6a84-11e9-87a0-cb1debfe4518.jpg)
+
 ![IMG-20190428-WA0017](https://user-images.githubusercontent.com/46895639/56883671-021a8d80-6a85-11e9-8e86-a9e208c28455.jpg)
 
 ## Sprint 1:
