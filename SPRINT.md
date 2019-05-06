@@ -23,12 +23,11 @@ Sl.no|Part Name|Material with which the part is made up of|Description about par
 ## CIRCUIT DIAGRAM
 
 ## IMAGES
-
-![IMG-20190428-WA0017](https://user-images.githubusercontent.com/46895639/56883671-021a8d80-6a85-11e9-8e86-a9e208c28455.jpg)
+![](https://user-images.githubusercontent.com/46895639/57207585-45787d00-6fec-11e9-96f0-a358f2743f4b.jpg)
 
 ## Sprint 1:
 
-![IMG-20190428-WA0019](https://user-images.githubusercontent.com/46895639/56883672-02b32400-6a85-11e9-9700-b3408e851cd3.jpg)
+
 
 ## Sprint 1:
 ![IMG-20190428-WA0020](https://user-images.githubusercontent.com/46895639/56883673-02b32400-6a85-11e9-866d-51ce74e2a88d.jpg)
