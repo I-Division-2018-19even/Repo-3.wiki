@@ -12,7 +12,7 @@ Sl.no|Part Name|Material with which the part is made up of|Description about par
 9|Hexagonal component base|Acrylic sheet|200mm*55mm*10mm(hexagon)|-|laser cutting|
 
 ## FLOW CHART
-
+![](https://user-images.githubusercontent.com/46895639/57208384-28927880-6ff1-11e9-968a-734cc1cdfae1.jpg)
 
 
 ## FABRICATION PLAN
