@@ -19,6 +19,14 @@ Sl.no|Part Name|Material with which the part is made up of|Description about par
    The idea of the sprint was to make the acrylic cut triangular base of the machine and fix all the 3 servo motors to it.
    Then the next task was to place another acrylic cut base on it in order to place arduino,breadboard and bluetooth module on it.Once all this was done,the next task was to attach the connecting rods to all the three servos and then attach the joints which finally support the plate,to it.Hence we arrive at the final stage which consists of fixing the top plate to the joints by using suitable clamps.
 
+Sl.no|PARTS OF THE SPRINT|Fabrication
+-|----|-------|
+1|Triangular base|Acrylic sheet
+2|Hexagonal mid base|Acryalic sheet
+3|Connecting linkages|Acrylic and l clamps
+4|Top plate|Foam sheet
+
+
 
 ## CIRCUIT DIAGRAM
 ![](https://user-images.githubusercontent.com/46895639/57207290-1d881a00-6fea-11e9-853a-a32ae3e31c7e.png)
