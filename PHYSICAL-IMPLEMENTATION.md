@@ -26,14 +26,14 @@ Sl.no|Part Name|Material with which the part is made up of|Description about par
 ## IMAGES
 ![](https://user-images.githubusercontent.com/46895639/57207585-45787d00-6fec-11e9-96f0-a358f2743f4b.jpg)
 
-## Sprint 1:
+
 ![](https://user-images.githubusercontent.com/46895639/57207681-cc2d5a00-6fec-11e9-9389-6bb23f1cc883.jpg)
 
 
 
-## Sprint 1:
 
-## Sprint 2:
+
+
 
 ![IMG-20190428-WA0025](https://user-images.githubusercontent.com/46895639/56883674-02b32400-6a85-11e9-82e1-b4e48b3ac04a.jpg)
 ![IMG-20190428-WA0004](https://user-images.githubusercontent.com/46895639/56883675-034bba80-6a85-11e9-8f67-2c2709214966.jpg)
