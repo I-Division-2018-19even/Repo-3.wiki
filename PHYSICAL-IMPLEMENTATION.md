@@ -26,6 +26,9 @@ Sl.no|PARTS OF THE SPRINT|Fabrication
 3|Connecting linkages|Acrylic and l clamps
 4|Top plate|Foam sheet
 
+# INTERACTION DETAILS:
+
+
 
 
 ## CIRCUIT DIAGRAM
