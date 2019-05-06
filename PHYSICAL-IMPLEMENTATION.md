@@ -22,7 +22,7 @@ Sl.no|Part Name|Material with which the part is made up of|Description about par
 Sl.no|PARTS OF THE SPRINT|Fabrication
 -|----|-------|
 1|Triangular base|Acrylic sheet
-2|Hexagonal mid base|Acryalic sheet
+2|Hexagonal mid base|Acrylic sheet
 3|Connecting linkages|Acrylic and L clamps
 4|Top plate|Foam sheet
 
