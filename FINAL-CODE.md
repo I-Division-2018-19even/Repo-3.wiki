@@ -66,13 +66,24 @@ void loop()
          if(value>90 && value<=180)
 
       {
-      Serial.println(value); 
-      int servo3_position = map(value, 91, 180, 110, 0);
-      servo3.write(servo3_position);
-      int servo1_position = map(value, 91, 180, 0, 110);
-      servo1.write(servo1_position);
-      int servo2_position = map(value, 91, 180, 110, 0);
-      servo2.write(servo2_position);
-    } 
+
+
+          Serial.println(value); 
+
+          int servo3_position = map(value, 91, 180, 110, 0);
+
+            servo3.write(servo3_position);
+
+           int servo1_position = map(value, 91, 180, 0, 110);
+
+           servo1.write(servo1_position);
+
+           int servo2_position = map(value, 91, 180, 110, 0);
+
+          servo2.write(servo2_position);
+
+    }
+   
   }
+
 }
