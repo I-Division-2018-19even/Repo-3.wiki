@@ -31,5 +31,7 @@ Sl.no|Part Name|Material with which the part is made up of|Description about par
 
 ![](https://user-images.githubusercontent.com/46895639/57207885-ef0c3e00-6fed-11e9-82d8-2d5b1e380afe.jpg)
 
+![](https://user-images.githubusercontent.com/46895639/57208015-e0725680-6fee-11e9-9469-4a835c50237c.jpg)
+
 
 
