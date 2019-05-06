@@ -23,7 +23,7 @@ Sl.no|PARTS OF THE SPRINT|Fabrication
 -|----|-------|
 1|Triangular base|Acrylic sheet
 2|Hexagonal mid base|Acryalic sheet
-3|Connecting linkages|Acrylic and l clamps
+3|Connecting linkages|Acrylic and L clamps
 4|Top plate|Foam sheet
 
 # INTERACTION DETAILS:
