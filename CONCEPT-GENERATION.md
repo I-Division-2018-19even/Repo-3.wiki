@@ -23,4 +23,4 @@ Sl.no|Part Name|Material with which the part is made up of|Description about par
 9|Hexagonal component base|Acrylic sheet|200mm*55mm*10mm(hexagon)|-|laser cutting|
 
 ## CIRCUIT DIAGRAM:
-![](https://user-images.githubusercontent.com/46895639/54087786-ba2c9380-437c-11e9-9f02-2b34f7919fd4.jpeg)
+https://user-images.githubusercontent.com/46895639/57207143-e6653900-6fe8-11e9-9541-0ff11dccf818.jpg
