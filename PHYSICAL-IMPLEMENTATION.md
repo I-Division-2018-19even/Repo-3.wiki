@@ -1,7 +1,7 @@
 ## Bill of Materials:
 Sl.no|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed
--|----|-------|------------------------------------------|-|----|
-1|Arduino Mega|-|The Arduino Mega 2560 is a microcontroller board based on the ATmega2560. It has 54 digital input/output pins (of which 15 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.|1|
+-|----|-------|-------------------|------|----|
+1|Arduino Mega|-|AT2560|1|
 2|Bread Board|-| Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.|1|
 3|Servo Motors|-|A servo motor is a closed-loop system that uses position feedback to control its motion and final position. |3|
 4|Bluetooth Module|-|HC-05 module is an easy to use Bluetooth SPP (Serial Port Protocol) module, designed for transparent wireless serial connection setup. |1
@@ -54,4 +54,87 @@ Special interaction|NO|NO
 
 
 #CODE:
+#include <SoftwareSerial.h>
 
+#include <Servo.h>
+
+Servo servo1;
+
+Servo servo2;
+
+Servo servo3;
+
+int TX = 10;
+
+int RX = 11;
+
+SoftwareSerial HC_06(TX, RX); //Bluetooth TX to 10 and Bluetooth RX to 11.
+
+void setup()
+
+{
+
+servo1.attach(9);
+
+servo2.attach(8);
+
+servo3.attach(12);
+
+Serial.begin(9600);
+
+HC_06.begin(9600);
+
+}
+
+void loop()
+
+{
+
+ if(HC_06.available()> 0 ) 
+
+  {
+
+    int value = HC_06.read(); 
+
+      if(value>=0 && value<=90)
+
+     {
+
+
+        Serial.println(value); 
+
+        int servo1_position = map(value, 0, 90, 0, 110);
+
+        servo1.write(servo1_position);
+
+
+       int servo2_position = map(value, 0, 90, 0, 110);
+
+
+        servo2.write(servo2_position);
+  
+}
+
+     if(value>90 && value<=180)
+
+  {
+
+
+      Serial.println(value); 
+
+      int servo3_position = map(value, 91, 180, 110, 0);
+
+        servo3.write(servo3_position);
+
+       int servo1_position = map(value, 91, 180, 0, 110);
+
+       servo1.write(servo1_position);
+
+       int servo2_position = map(value, 91, 180, 110, 0);
+
+      servo2.write(servo2_position);
+
+}
+}
+
+}
