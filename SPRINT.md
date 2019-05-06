@@ -15,7 +15,9 @@ Sl.no|Part Name|Material with which the part is made up of|Description about par
 
 
 
-## FABRICATION PROCESS
+## FABRICATION PLAN
+   The idea of the sprint was to make the acrylic cut triangular base of the machine and fix all the 3 servo motors to it.
+   Then the next task was to place another acrylic cut base on it in order to place arduino,breadboard and bluetooth module on it.Once all this was done,the next task was to attach the connecting rods to all the three servos and then attach the joints which finally support the plate,to it.Hence we arrive at the final stage which consists of fixing the top plate to the joints by using suitable clamps.
 
 
 ## CIRCUIT DIAGRAM
