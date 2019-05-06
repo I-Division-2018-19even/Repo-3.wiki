@@ -1,7 +1,7 @@
 ## Bill of Materials:
 Sl.no|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed
 -|----|-------|-------------------|------|----|
-1|Arduino Mega|-|AT2560|1|
+1|Arduino Mega|-|The Arduino Mega 2560 is a microcontroller board based on the ATmega2560. It has 54 digital input/output pins (of which 15 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.|1|
 2|Bread Board|-| Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.|1|
 3|Servo Motors|-|A servo motor is a closed-loop system that uses position feedback to control its motion and final position. |3|
 4|Bluetooth Module|-|HC-05 module is an easy to use Bluetooth SPP (Serial Port Protocol) module, designed for transparent wireless serial connection setup. |1
