@@ -1,13 +1,12 @@
-# 1:BASE:
+# 1.Top Plate:
 ![](https://user-images.githubusercontent.com/46895639/57206757-f9c2d500-6fe5-11e9-8fcf-661d86c6974a.jpg)
 
-# ACRYLIC BASE:
+# 2.Mid supporting base:
 ![](https://user-images.githubusercontent.com/46895639/57206758-f9c2d500-6fe5-11e9-8d08-f9597d13df0a.jpg)
 
+# 3.Bottom Base:
 
-
-
-# CONNECTING RODS:
+# 4.Connecting rods:
 ![](https://user-images.githubusercontent.com/46895639/57206822-676f0100-6fe6-11e9-9984-3787b0603721.jpg)
 
 # FULL ASSEMBLY:
