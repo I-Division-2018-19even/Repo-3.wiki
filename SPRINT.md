@@ -21,6 +21,7 @@ Sl.no|Part Name|Material with which the part is made up of|Description about par
 
 
 ## CIRCUIT DIAGRAM
+![](https://user-images.githubusercontent.com/46895639/57207290-1d881a00-6fea-11e9-853a-a32ae3e31c7e.png)
 
 ## IMAGES
 ![](https://user-images.githubusercontent.com/46895639/57207585-45787d00-6fec-11e9-96f0-a358f2743f4b.jpg)
@@ -31,7 +32,6 @@ Sl.no|Part Name|Material with which the part is made up of|Description about par
 
 
 ## Sprint 1:
-![IMG-20190428-WA0020](https://user-images.githubusercontent.com/46895639/56883673-02b32400-6a85-11e9-866d-51ce74e2a88d.jpg)
 
 ## Sprint 2:
 
