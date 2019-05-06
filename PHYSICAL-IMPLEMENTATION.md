@@ -28,17 +28,14 @@ Sl.no|PARTS OF THE SPRINT|Fabrication
 
 # INTERACTION DETAILS:
 
-### User input system:
+|**|Movement and linkage system |user input system|
+|--|--|---
+Energy interaction|YES|NO
+Data interaction|YES|YES
+Material interaction|NO|NO
+Special interaction|NO|NO
 
-**|Movement and linkage system |Notification|
-|----|-----|----
-Energy Interaction|NO|NO
-Data Interaction|YES|YES
-Material Interaction|NO|NO
-Spatial Interaction|NO|YES
-
-### Explanation: The movement system and the notification system involve the data interaction.Even they are connected spatially as to notify when control is lost.
-
+### Explanation:User input system to movement system only data transfer takes place,when the app commands to do it.
 
 
 
