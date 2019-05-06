@@ -141,3 +141,13 @@ void loop()
 }
 
 }
+
+
+
+### Testing Phase:
+
+## Functionally Testing Report:
+
+Function|Planed Input|Test Procedure|Output after testing|Pass/Fail|
+-|---------|------------|-----------|---|
+1|Proper movement of servo motors based on commands|Commands were given to the servo motors through the app and 2 servos should operate through 1 button and all 3 servos by another botton|Accordingly the plate moves left right and up down|Pass
