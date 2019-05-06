@@ -26,6 +26,7 @@ Sl.no|Part Name|Material with which the part is made up of|Description about par
 ![](https://user-images.githubusercontent.com/46895639/57207585-45787d00-6fec-11e9-96f0-a358f2743f4b.jpg)
 
 ## Sprint 1:
+![](https://user-images.githubusercontent.com/46895639/57207681-cc2d5a00-6fec-11e9-9389-6bb23f1cc883.jpg)
 
 
 
