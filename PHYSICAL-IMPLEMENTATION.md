@@ -4,7 +4,7 @@ Sl.no|Part Name|Material with which the part is made up of|Description about par
 1|Arduino Mega|-|AT2560|1|
 2|Bread Board|-| Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.|1|
 3|Servo Motors|-|A servo motor is a closed-loop system that uses position feedback to control its motion and final position. |3|
-4|Bluetooth Module|-|-|1
+4|Bluetooth Module|-|HC-05 module is an easy to use Bluetooth SPP (Serial Port Protocol) module, designed for transparent wireless serial connection setup. |1
 5|connecting rods|-|150mm*8mm|3|
 6|Servo arms with multiple holes for adjustability|-|-|3|
 7|Balancing top plate|Foam sheet|(160mm*70mm) (10mm height)|-|Manual cutting|
