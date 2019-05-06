@@ -24,4 +24,4 @@ Sl.no|Part Name|Material with which the part is made up of|Description about par
 
 ## CIRCUIT DIAGRAM:
 
-![](https://user-images.githubusercontent.com/46895639/57207143-e6653900-6fe8-11e9-9541-0ff11dccf818.jpg)
+![](https://user-images.githubusercontent.com/46895639/57207277-06492c80-6fea-11e9-9057-a9cb8b3ec5b7.png)
