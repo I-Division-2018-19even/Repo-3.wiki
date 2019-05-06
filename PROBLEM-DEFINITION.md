@@ -61,7 +61,7 @@ STRESS RELIEF|1|1|0|****|2
 ### Problem definition version 1.1
 
 
-Design an auto balancing innovative machine which serves as an useless machine, entertainment source and a stress reliever in a company workplace.
+Design an balancing innovative machine which serves as an useless machine, entertainment source and a stress reliever in a company workplace.
 It should be user-friendly and all the age groups can be entertained.It should be portable in nature.It should be distractfull and interactive enough to steer themselves from regular stress at a desk job.
 
 
