@@ -1,8 +1,8 @@
 ## Bill of Materials:
 Sl.no|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed
--|----|-------|-----|------|----|
+-|----|-------|-------------------|------|----|
 1|Arduino Mega|-|AT2560|1|
-2|Bread Board|-|-|1|
+2|Bread Board|-| Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.|1|
 3|Servo Motors|-||3|
 4|Bluetooth Module|-|-|1
 5|connecting rods|-|150mm*8mm|3|
